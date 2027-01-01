@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##EVMS###",
+    "#S##I###T",
+    "#C##C#A#R",
+    "#AUDREY#I",
+    "#M##O#Y#B",
+    "##KUSHARE",
+    "####O#P##",
+    "####F#P##",
+    "##CUTTACK"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "EVMS",
+      "clue": "Machines on which Indians cast votes, in short",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Last FY, EC projected Rs 36 crore for EVMs, why it rose to Rs 987 crore",
+        "url": "https://indianexpress.com/article/india/evm-budget-allocation-election-commission-11021088/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MICROSOFT",
+      "clue": "Tech giant led by Satya Nadella",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft tracked hackers using AI: Here’s how they planned, executed cyber attacks",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/ai-cyber-attacks-what-microsoft-found-hackers-operations-11020218/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "SCAM",
+      "clue": "A swindle, such as a fake job offer",
+      "topic": "current_affairs",
+      "source": {
+        "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+        "url": "https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "TRIBE",
+      "clue": "Asa ___, England's new Test batter",
+      "topic": "sports",
+      "source": {
+        "title": "Why is England’s breakout Test debutant Asa Tribe out of the South Africa series?",
+        "url": "https://indianexpress.com/article/sports/cricket/asa-tribe-ruled-out-south-africa-test-series-emergency-eye-surgery-11021052/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "AYYAPPA",
+      "clue": "Deity of Sabarimala, honoured by a Deeksha",
+      "topic": "entertainment",
+      "source": {
+        "title": "Allu Arjun’s son Allu Ayaan takes Ayyappa Deeksha, Upasana calls it ‘true parenting’",
+        "url": "https://indianexpress.com/article/entertainment/telugu/allu-arjuns-son-allu-ayaan-takes-ayyappa-deeksha-upasana-calls-it-true-parenting-11020810/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "AUDREY",
+      "clue": "Name of Mitchell Marsh's second child",
+      "topic": "sports",
+      "source": {
+        "title": "‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement",
+        "url": "https://indianexpress.com/article/sports/cricket/mitchell-marsh-psl-deal-ipl-retirement-amazing-money-11020514/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "KUSHARE",
+      "clue": "Sarvesh ___, Indian high jumper",
+      "topic": "sports",
+      "source": {
+        "title": "Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+        "url": "https://indianexpress.com/article/sports/tejaswin-shankar-indian-athletics-roadmap-coaching-2036-olympics-11020613/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "CUTTACK",
+      "clue": "Odisha city where India recently beat Sri Lanka in a T20I",
+      "topic": "sports",
+      "source": {
+        "title": "Captain Shreyas needs runs more than wins",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-needs-runs-more-than-wins-india-captain-11020984/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "EVMS"
+        },
+        {
+          "word": "3D",
+          "guess": "SCAM"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "5D",
+          "guess": "AYYAPPA"
+        },
+        {
+          "word": "6A",
+          "guess": "AUDREY"
+        },
+        {
+          "word": "7A",
+          "guess": "KUSHARE"
+        },
+        {
+          "word": "8A",
+          "guess": "CUTTACK"
+        },
+        {
+          "word": "2D",
+          "guess": "MICROSOFT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "EVMS"
+        },
+        {
+          "word": "3D",
+          "guess": "SCAM"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "5D",
+          "guess": "AYYAPPA"
+        },
+        {
+          "word": "2D",
+          "guess": "MICROSOFT"
+        },
+        {
+          "word": "8A",
+          "guess": "CUTTACK"
+        },
+        {
+          "word": "6A",
+          "guess": "AUDREY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MICROSOFT"
+        },
+        {
+          "word": "5D",
+          "guess": "AYYAPPA"
+        },
+        {
+          "word": "4D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "3D",
+          "guess": "SCAM"
+        },
+        {
+          "word": "1A",
+          "guess": "EVMS"
+        },
+        {
+          "word": "8A",
+          "guess": "CUTTACK"
+        },
+        {
+          "word": "6A",
+          "guess": "AUDREY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#########",
+    "##H#M###T",
+    "VAANAM##H",
+    "E#R#Z###U",
+    "M#I#H#P#S",
+    "P#SHAMI#H",
+    "A###M#S#A",
+    "T##BASTAR",
+    "I#####E#A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "HARIS",
+      "clue": "He missed the foundation stone ceremony but turned up at St Patrick's Church",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why Bengaluru’s ministers snubbed CM Shivakumar ahead of civic polls",
+        "url": "https://indianexpress.com/article/political-pulse/bengaluru-ministers-snub-shivakumar-civic-polls-11022881/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "MAZHAMA",
+      "clue": "Track from Baramulla to here had far more snow than Budgam or Srinagar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways steps in with 7 specials as J-K snowfall hits air, road traffic",
+        "url": "https://indianexpress.com/article/business/amid-heavy-snowfall-in-kashmir-railways-steps-in-and-runs-7-special-trains-11023012/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "THUSHARA",
+      "clue": "He shared the new ball with Wickramasinghe as India raced to 46 in two overs",
+      "topic": "sports",
+      "source": {
+        "title": "Vaibhav Sooryavanshi has the shots, but the real deal is his temperament",
+        "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-shots-but-real-deal-temperament-11023133/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "VAANAM",
+      "clue": "Irandu ___, the Christmas release with Vishnu Vishal and Mamitha Baiju",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nani praises Vishnu Vishal, Mamitha Baiju film Irandu Vaanam: ‘Worked like magic’",
+        "url": "https://indianexpress.com/article/entertainment/tamil/nani-praises-vishnu-vishal-mamitha-baiju-film-irandu-vaanam-11022472/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "VEMPATI",
+      "clue": "He likened the censor board's examining committees to a jury system",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Nearly 20% films undergo post-certification modifications’: CBFC chief after King row",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/nearly-20-films-undergo-post-certification-modifications-cbfc-chief-after-king-row-11022738/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "PISTE",
+      "clue": "The strip on which fencers duel",
+      "topic": "sports",
+      "source": {
+        "title": "I had to become an influencer to afford being a fencer. Now, I’m calling it quits",
+        "url": "https://indianexpress.com/article/sports/jyotika-dutta-retirement-fencing-epee-instagram-influencer-olympics-11022428/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "SHAMI",
+      "clue": "India pacer Mohammad, who has joined the Rashtriya Lok Dal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mohammad Shami begins new innings, joins RLD days after attending PM Modi’s rally",
+        "url": "https://indianexpress.com/article/political-pulse/mohammed-shami-joins-rld-jayant-chaudhary-amroha-2027-uttar-pradesh-polls-bjp-nda-11022797/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "BASTAR",
+      "clue": "Chhattisgarh tribal region where the BJP swept four civic president seats",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Assembly vandalism shocker, BJP celebrates Bastar sweep in civic elections",
+        "url": "https://indianexpress.com/article/india/after-assembly-vandalism-shocker-bjp-celebrates-bastar-sweep-in-civic-elections-11023168/",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "THUSHARA"
+        },
+        {
+          "word": "4A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "5D",
+          "guess": "PISTE"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "7A",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "4D",
+          "guess": "PRASOON"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "4A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "4D",
+          "guess": "VEMPATI"
+        },
+        {
+          "word": "7A",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "5D",
+          "guess": "PISTE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HARIS"
+        },
+        {
+          "word": "2D",
+          "guess": "MAZHAMA"
+        },
+        {
+          "word": "4A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "5D",
+          "guess": "PISTE"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "7A",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

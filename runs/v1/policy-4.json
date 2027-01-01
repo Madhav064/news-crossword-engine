@@ -1,0 +1,100 @@
+{
+  "version": 4,
+  "counts": {
+    "sports_fan/headline/direct": [
+      7.728,
+      0.0
+    ],
+    "sports_fan/full/direct": [
+      4.848,
+      0.0
+    ],
+    "entertainment_fan/headline/direct": [
+      7.288,
+      0.0
+    ],
+    "entertainment_fan/full/direct": [
+      2.952,
+      0.0
+    ],
+    "entertainment_fan/hidden/direct": [
+      1.824,
+      0.512
+    ],
+    "current_affairs_fan/full/direct": [
+      3.776,
+      1.0
+    ],
+    "current_affairs_fan/headline/direct": [
+      5.464,
+      0.0
+    ],
+    "current_affairs_fan/hidden/direct": [
+      1.824,
+      0.512
+    ],
+    "sports_fan/full/oblique": [
+      0.64,
+      0.0
+    ],
+    "sports_fan/full/insider": [
+      2.44,
+      0.0
+    ],
+    "sports_fan/hidden/insider": [
+      3.2800000000000002,
+      4.68
+    ],
+    "entertainment_fan/full/insider": [
+      4.08,
+      0.0
+    ],
+    "entertainment_fan/hidden/insider": [
+      1.0,
+      5.32
+    ],
+    "entertainment_fan/hidden/oblique": [
+      0.0,
+      0.64
+    ],
+    "current_affairs_fan/full/insider": [
+      3.88,
+      0.0
+    ],
+    "current_affairs_fan/hidden/oblique": [
+      0.64,
+      0.0
+    ],
+    "current_affairs_fan/hidden/insider": [
+      1.0,
+      5.52
+    ]
+  },
+  "lessons": [
+    {
+      "text": "Do not pick answers that a reader can get from general knowledge alone once they see the clue, such as household-name firms, everyday civic terms or common words. Prefer words that depend on a specific detail of the day's story.",
+      "because": "1A, 2D, 3D and 5D were solved by all three readers, including those who saw only headlines; their clues could be answered from common knowledge.",
+      "learned_in_round": 1
+    },
+    {
+      "text": "Give only one identifying handle in a clue. Do not add a second fact, a worked example or a narrowing detail that independently points to the answer.",
+      "because": "3D added an example to the definition, 5D paired a famous shrine with a named observance, and 8A gave both the state and the recent match. All three readers solved all three.",
+      "learned_in_round": 1
+    },
+    {
+      "text": "Before finalising a clue, cover the story and check whether its wording narrows the answer to a small familiar set, such as a type of game or a famous person's surname. If it does, rewrite it to rest on the story's own detail.",
+      "because": "In 3D, the number and table wording let sports_fan solve from the headline alone. In 5A, the physicist route let current_affairs_fan do the same.",
+      "learned_in_round": 2
+    },
+    {
+      "text": "For an answer found only inside the article, build the clue on one concrete action, comparison or remark from the story, without describing the answer's general meaning or usual title.",
+      "because": "1D, 2D, 3D and 4D were each solved by the reader who had the article and by neither headline-only reader; the only wrong guess, on 4D, was a plausible alternative name.",
+      "learned_in_round": 3
+    },
+    {
+      "text": "Do not put in a clue any companion part of a well-known story, title, website name or stock phrase that lets a reader complete the answer from memory. Use a story detail that has no such fixed partner.",
+      "because": "In 4D, naming one character from a famous tale led to another, and in 6A, the question a well-known site asks led to its name; all three readers solved both.",
+      "learned_in_round": 4
+    }
+  ]
+}

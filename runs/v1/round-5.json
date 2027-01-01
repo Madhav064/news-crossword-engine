@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##APOLOGY",
+    "##N######",
+    "#FIFER###",
+    "##M###B#R",
+    "#MASHRAFE",
+    "##L###S#I",
+    "BISCUIT#N",
+    "######A##",
+    "####GUREZ"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "APOLOGY",
+      "clue": "FWICE, IMPPA and IFTDA all pressed a veteran actor for this",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naseeruddin Shah doesn’t owe Dhurandhar an apology. Bollywood needs to learn to disagree",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/naseeruddin-shah-doesnt-owe-dhurandhar-an-apology-bollywood-needs-to-learn-to-disagree-11021870/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ANIMALS",
+      "clue": "What the pieces looked like on the board that gripped a five-year-old Pranav",
+      "topic": "sports",
+      "source": {
+        "title": "Pranav Venkatesh: the making of India’s new World Rapid chess champion",
+        "url": "https://indianexpress.com/article/sports/chess/pranav-venkatesh-the-making-of-indias-new-world-rapid-chess-champion-11026030/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "FIFER",
+      "clue": "Nagwaswalla's five-wicket haul against Services, in cricket slang",
+      "topic": "sports",
+      "source": {
+        "title": "Arzan Nagwaswalla lost his swing to injury. Now, he takes first fifer since 2023",
+        "url": "https://indianexpress.com/article/sports/cricket/arzan-nagwaswalla-lost-swing-injury-first-fifer-2023-11026067/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "BASTAR",
+      "clue": "Tribal Chhattisgarh region where the BJP took all four Nagar Panchayats",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Chhattisgarh civic polls, a mixed bag: BJP sweeps Bastar, Congress holds out in towns",
+        "url": "https://indianexpress.com/article/political-pulse/chhattisgarh-civic-poll-results-2026-bjp-congress-bastar-nagar-panchayat-11025799/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "REIN",
+      "clue": "Netanel Rubin's firm, whose claims Amazon said were overstated",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amazon’s AI health assistant can be tricked into exposing own security flaws: Report",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MASHRAFE",
+      "clue": "Ex-Bangladesh cricket captain Mortaza, remanded by a Dhaka court",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why were Mashrafe Mortaza and his father arrested in Bangladesh?",
+        "url": "https://indianexpress.com/article/world/bangladesh-ex-cricket-captain-mashrafe-mortaza-father-remanded-anti-terrorism-case-dhaka-11025850/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BISCUIT",
+      "clue": "The teatime treat in Kamal's chat with Chiranjeevi about sharing hits",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kamal Haasan reveals why he, Rajinikanth stopped working together 45 years ago: ‘Brought us stardom’",
+        "url": "https://indianexpress.com/article/entertainment/tamil/kamal-haasan-reveals-why-he-rajinikanth-stopped-working-together-45-years-ago-brought-us-stardom-11025632/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "GUREZ",
+      "clue": "Its villages got air drops as a Level 5 'Black' avalanche warning was issued",
+      "topic": "current_affairs",
+      "source": {
+        "title": "As incessant snowfall takes a break, Kashmir stares at another ‘unusual’ problem",
+        "url": "https://indianexpress.com/article/india/kashmir-snowfall-death-toll-rises-tourists-evacuated-from-sonamarg-amid-rescue-ops-omar-abdullah-flags-waterlogging-concerns-11025995/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FIFER"
+        },
+        {
+          "word": "3D",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "1D",
+          "guess": "ANIMALS"
+        },
+        {
+          "word": "1A",
+          "guess": "APOLOGY"
+        },
+        {
+          "word": "5A",
+          "guess": "MASHRAFE"
+        },
+        {
+          "word": "6A",
+          "guess": "BISCUIT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FIFER"
+        },
+        {
+          "word": "3D",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "5A",
+          "guess": "MASHRAFE"
+        },
+        {
+          "word": "6A",
+          "guess": "BISCUIT"
+        },
+        {
+          "word": "1A",
+          "guess": "APOLOGY"
+        },
+        {
+          "word": "1D",
+          "guess": "ANIMALS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FIFER"
+        },
+        {
+          "word": "4D",
+          "guess": "REIN"
+        },
+        {
+          "word": "5A",
+          "guess": "MASHRAFE"
+        },
+        {
+          "word": "7A",
+          "guess": "GUREZ"
+        },
+        {
+          "word": "3D",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "1A",
+          "guess": "APOLOGY"
+        },
+        {
+          "word": "6A",
+          "guess": "BISCUIT"
+        },
+        {
+          "word": "1D",
+          "guess": "ANIMALS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

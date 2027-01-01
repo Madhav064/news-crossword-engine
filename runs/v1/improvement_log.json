@@ -1,0 +1,320 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-25",
+    "solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "on_target": 0,
+    "distance": 4,
+    "expected": {
+      "sports_fan": 4.98,
+      "entertainment_fan": 4.98,
+      "current_affairs_fan": 4.98
+    },
+    "change": {
+      "diagnosis": "The puzzle was too easy (8, 7 and 7 of 8), and the only misses were on a little-known surname found only inside an article, which the two readers who had seen just the headline left blank.",
+      "lessons_added": [
+        {
+          "text": "Do not pick answers that a reader can get from general knowledge alone once they see the clue, such as household-name firms, everyday civic terms or common words. Prefer words that depend on a specific detail of the day's story.",
+          "because": "1A, 2D, 3D and 5D were solved by all three readers, including those who saw only headlines; their clues could be answered from common knowledge.",
+          "learned_in_round": 1
+        },
+        {
+          "text": "Give only one identifying handle in a clue. Do not add a second fact, a worked example or a narrowing detail that independently points to the answer.",
+          "because": "3D added an example to the definition, 5D paired a famous shrine with a named observance, and 8A gave both the state and the recent match. All three readers solved all three.",
+          "learned_in_round": 1
+        }
+      ],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 0.62,
+        "full/oblique": 0.5,
+        "full/insider": 0.38,
+        "headline/direct": 0.62,
+        "headline/oblique": 0.5,
+        "headline/insider": 0.38,
+        "hidden/direct": 0.62,
+        "hidden/oblique": 0.5,
+        "hidden/insider": 0.38
+      },
+      "estimates_after": {
+        "full/direct": 0.99,
+        "full/oblique": 0.9,
+        "full/insider": 0.85,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.92,
+        "headline/insider": 0.87,
+        "hidden/direct": 0.68,
+        "hidden/oblique": 0.62,
+        "hidden/insider": 0.5
+      }
+    },
+    "rejected": [
+      "dropped direct clue for DUNESDAY: Clue gives it away: 'Dune' and 'Doomsday' spell out the answer.",
+      "dropped direct clue for SATYA: Article only says \"Satya director\"; nothing about gangsters or classic status.",
+      "dropped direct clue for MEHMOOD: Mentorship supported, but article never calls him a comedian or comedy legend.",
+      "dropped direct clue for DIAGON: Article names Diagon Alley but never says it's a shopping street."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "9cf8e303843e14be"
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-26",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "on_target": 2,
+    "distance": 1,
+    "expected": {
+      "sports_fan": 5.75,
+      "entertainment_fan": 5.81,
+      "current_affairs_fan": 5.81
+    },
+    "change": {
+      "diagnosis": "Two readers landed in the target and one fell short with only blanks on unread stories, while two answers leaked to non-readers because the clue's wording pointed to them through general knowledge.",
+      "lessons_added": [
+        {
+          "text": "Before finalising a clue, cover the story and check whether its wording narrows the answer to a small familiar set, such as a type of game or a famous person's surname. If it does, rewrite it to rest on the story's own detail.",
+          "because": "In 3D, the number and table wording let sports_fan solve from the headline alone. In 5A, the physicist route let current_affairs_fan do the same.",
+          "learned_in_round": 2
+        }
+      ],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 0.99,
+        "full/oblique": 0.9,
+        "full/insider": 0.85,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.92,
+        "headline/insider": 0.87,
+        "hidden/direct": 0.68,
+        "hidden/oblique": 0.62,
+        "hidden/insider": 0.5
+      },
+      "estimates_after": {
+        "full/direct": 0.99,
+        "full/oblique": 0.96,
+        "full/insider": 0.97,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.93,
+        "headline/insider": 0.89,
+        "hidden/direct": 0.62,
+        "hidden/oblique": 0.44,
+        "hidden/insider": 0.21
+      }
+    },
+    "rejected": [
+      "rejected Ayub: evidence is not a quote from the article",
+      "rejected Kuldeep: evidence is not a quote from the article",
+      "rejected Bronny: evidence is not a quote from the article",
+      "rejected fadeaway: evidence is not a quote from the article",
+      "rejected Newton: evidence is not a quote from the article",
+      "rejected Harmer: evidence is not a quote from the article",
+      "rejected southpaw: evidence is not a quote from the article",
+      "rejected Gurnoor: evidence is not a quote from the article",
+      "rejected Siraj: evidence is not a quote from the article",
+      "rejected Budapest: evidence is not a quote from the article",
+      "rejected roulette: evidence is not a quote from the article",
+      "rejected Khiladi: evidence is not a quote from the article",
+      "rejected Daraar: evidence is not a quote from the article",
+      "rejected Suhana: evidence is not a quote from the article",
+      "rejected Baazigar: evidence is not a quote from the article",
+      "rejected Bethlehem: evidence is not a quote from the article",
+      "rejected Jogi: evidence is not a quote from the article",
+      "rejected cutout: evidence is not a quote from the article",
+      "rejected Megaverse: evidence is not a quote from the article",
+      "rejected trishuls: evidence is not a quote from the article",
+      "rejected Bhairava: evidence is not a quote from the article",
+      "rejected Ladak: evidence is not a quote from the article",
+      "rejected Hershel: evidence is not a quote from the article",
+      "rejected Volendam: evidence is not a quote from the article",
+      "rejected Muse: evidence is not a quote from the article",
+      "rejected linen: evidence is not a quote from the article",
+      "rejected Benapole: evidence is not a quote from the article",
+      "rejected repoll: evidence is not a quote from the article",
+      "rejected Nasscom: evidence is not a quote from the article",
+      "rejected Hasina: evidence is not a quote from the article",
+      "rejected Vaishnaw: evidence is not a quote from the article",
+      "rejected Patnaik: evidence is not a quote from the article",
+      "dropped insider clue for NEWTON: \"The Heath whose\" is garbled; doesn't say answer is part of United's former club name. Try \"___ Heath\" fill-in."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "9cf8e303843e14be"
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-27",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "distance": 0,
+    "expected": {
+      "sports_fan": 6.03,
+      "entertainment_fan": 4.97,
+      "current_affairs_fan": 5.83
+    },
+    "change": {
+      "diagnosis": "All three readers landed in the 5 to 6 target: article-only details separated readers well, while dictionary-style and well-known answers were solved by everyone.",
+      "lessons_added": [
+        {
+          "text": "For an answer found only inside the article, build the clue on one concrete action, comparison or remark from the story, without describing the answer's general meaning or usual title.",
+          "because": "1D, 2D, 3D and 4D were each solved by the reader who had the article and by neither headline-only reader; the only wrong guess, on 4D, was a plausible alternative name.",
+          "learned_in_round": 3
+        }
+      ],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 0.99,
+        "full/oblique": 0.96,
+        "full/insider": 0.97,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.93,
+        "headline/insider": 0.89,
+        "hidden/direct": 0.62,
+        "hidden/oblique": 0.44,
+        "hidden/insider": 0.21
+      },
+      "estimates_after": {
+        "full/direct": 1.0,
+        "full/oblique": 0.97,
+        "full/insider": 0.99,
+        "headline/direct": 1.0,
+        "headline/oblique": 0.94,
+        "headline/insider": 0.91,
+        "hidden/direct": 0.69,
+        "hidden/oblique": 0.4,
+        "hidden/insider": 0.11
+      }
+    },
+    "rejected": [
+      "rejected SIGNALS: answer is not a word in the article",
+      "dropped insider clue for SACNILK: \"It\" doesn't say what kind of thing; call it a box office tracker.",
+      "dropped insider clue for MOHAN: LALIT also fits (5 letters); clue doesn't ask for surname.",
+      "dropped insider clue for KABINI: Article never mentions HD Kote Handpost.",
+      "dropped insider clue for PISTE: STRIP also fits: the article defines the piste as \"the strip on which we fence\"."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "9cf8e303843e14be"
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-28",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 5
+    },
+    "on_target": 1,
+    "distance": 2,
+    "expected": {
+      "sports_fan": 5.59,
+      "entertainment_fan": 6.07,
+      "current_affairs_fan": 5.14
+    },
+    "change": {
+      "diagnosis": "Two readers solved 7 of 8, which is too easy, largely because clues for article-only answers such as 4D and 6A contained a famous reference that gave the answer to readers who had only seen the headline.",
+      "lessons_added": [
+        {
+          "text": "Do not put in a clue any companion part of a well-known story, title, website name or stock phrase that lets a reader complete the answer from memory. Use a story detail that has no such fixed partner.",
+          "because": "In 4D, naming one character from a famous tale led to another, and in 6A, the question a well-known site asks led to its name; all three readers solved both.",
+          "learned_in_round": 4
+        }
+      ],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 1.0,
+        "full/oblique": 0.97,
+        "full/insider": 0.99,
+        "headline/direct": 1.0,
+        "headline/oblique": 0.94,
+        "headline/insider": 0.91,
+        "hidden/direct": 0.69,
+        "hidden/oblique": 0.4,
+        "hidden/insider": 0.11
+      },
+      "estimates_after": {
+        "full/direct": 0.92,
+        "full/oblique": 0.94,
+        "full/insider": 0.98,
+        "headline/direct": 1.0,
+        "headline/oblique": 0.96,
+        "headline/insider": 0.93,
+        "hidden/direct": 0.69,
+        "hidden/oblique": 0.42,
+        "hidden/insider": 0.25
+      }
+    },
+    "rejected": [
+      "dropped direct clue for CAKE: It was 100 episodes of season 18, not KBC's 100th episode."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "9cf8e303843e14be"
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 8
+    },
+    "on_target": 2,
+    "distance": 2,
+    "expected": {
+      "sports_fan": 5.96,
+      "entertainment_fan": 5.56,
+      "current_affairs_fan": 5.99
+    },
+    "change": {
+      "diagnosis": "Two readers hit the target with 6 of 8, but the current affairs reader solved all 8 because several clues could be answered from a plain definition, a name's other half or an easy guess, while only the two obscure article-only proper nouns stopped the others.",
+      "lessons_added": [
+        {
+          "text": "When the answer is a piece of jargon or slang, do not spell out its literal definition and then name the field it comes from. Clue it through how it played out in the story, so that knowing the term is not enough on its own.",
+          "because": "2A gave the exact meaning of the term and labelled it as slang from the sport. All three readers solved it, two of them from the headline only.",
+          "learned_in_round": 5
+        }
+      ],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 0.92,
+        "full/oblique": 0.94,
+        "full/insider": 0.98,
+        "headline/direct": 1.0,
+        "headline/oblique": 0.96,
+        "headline/insider": 0.93,
+        "hidden/direct": 0.69,
+        "hidden/oblique": 0.42,
+        "hidden/insider": 0.25
+      },
+      "estimates_after": {
+        "full/direct": 0.94,
+        "full/oblique": 0.95,
+        "full/insider": 0.99,
+        "headline/direct": 1.0,
+        "headline/oblique": 0.96,
+        "headline/insider": 0.97,
+        "hidden/direct": 0.69,
+        "hidden/oblique": 0.44,
+        "hidden/insider": 0.33
+      }
+    },
+    "rejected": [
+      "dropped insider clue for MINAMARG: The post came from District Police Drass, not Minamarg police; it only names Minamarg police as the rescuers.",
+      "dropped insider clue for ROYALTIES: The irony was royalties stopping, not royalties; clue never says the answer is a payment.",
+      "dropped direct clue for SAYLI: Doesn't say a first name or singer is wanted; reads awkwardly.",
+      "dropped insider clue for KANJAK: \"Comparison\" doesn't say what kind of thing: a ritual, or the girls honoured in it.",
+      "dropped insider clue for RAMS: \"Dropped\" reads as removed or abandoned; the reviewer only mentions designer Dieter Rams. Say the purifier reminded the reviewer of this designer's work."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "9cf8e303843e14be"
+  }
+]

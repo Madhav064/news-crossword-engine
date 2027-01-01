@@ -1,0 +1,361 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-26",
+    "grid": [
+      "###B#T###",
+      "###E#E#R#",
+      "H##NEWTON",
+      "A##A#A#U#",
+      "R##P#R#L#",
+      "M#JOGI#E#",
+      "E##L###T#",
+      "RAGE###T#",
+      "####MUSE#"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "BENAPOLE",
+        "clue": "The Awami League's chosen crossing point for December 28",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Bangladesh unrest: BNP attacked, vehicles torched ahead of Hasina’s Dec 28 return plan",
+          "url": "https://indianexpress.com/article/world/bangladesh-violence-bnp-activists-attacked-vehicles-torched-as-sheikh-hasinas-return-plan-sparks-tension-11021944/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "TEWARI",
+        "clue": "His ex-officio seat lifts the Corporation's majority mark to 19",
+        "topic": "current_affairs",
+        "source": {
+          "title": "BJP-SAD wins Chandigarh ahead of Punjab elections, AAP faces a rout",
+          "url": "https://indianexpress.com/article/political-pulse/in-battle-for-chandigarh-bjp-trumps-congress-aap-routed-11021776/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "ROULETTE",
+        "clue": "Number 17 kept coming good for a dozing star at this table",
+        "topic": "entertainment",
+        "source": {
+          "title": "Rishi Kapoor passed out in casino after placing a bet, won 4 times: ‘Is this mine?’",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/rishi-kapoor-passed-out-casino-after-placing-bet-won-4-times-11021852/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "HARMER",
+        "clue": "Ponting cited Green's jitters against him on a turning Cape Town pitch",
+        "topic": "sports",
+        "source": {
+          "title": "For BGT in India, Ricky Ponting throws up unusual option as opener for Australia",
+          "url": "https://indianexpress.com/article/sports/cricket/india-australia-border-gavaskar-trophy-cameron-green-11021691/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "NEWTON",
+        "clue": "A physicist's surname that sat atop a Heath long before Old Trafford fame",
+        "topic": "sports",
+        "source": {
+          "title": "Why Manchester United fans want to turn Old Trafford into sea of green and gold on Sunday",
+          "url": "https://indianexpress.com/article/sports/football/manchester-united-fan-protests-old-trafford-green-and-gold-glazers-premier-league-relegation-11021851/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 3,
+        "answer": "JOGI",
+        "clue": "Song idea Shashwat Sachdev had toyed with since Veere Di Wedding",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Ranveer Singh suggested Hanumankind for Dhurandhar,’ reveals Shashwat Sachdev",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-singh-suggested-hanumankind-for-dhurandhar-reveals-shashwat-sachdev-11021765/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "RAGE",
+        "clue": "What Salman's SVC63 poster says it is time to unchain",
+        "topic": "entertainment",
+        "source": {
+          "title": "Salman Khan is ready to unleash his rage in SVC63; title glimpse to be revealed on his birthday",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-svc63-title-glimpse-to-be-revealed-on-birthday-11021813/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 5,
+        "answer": "MUSE",
+        "clue": "Meta's AI assistant newly rolled out to Indians",
+        "topic": "current_affairs",
+        "source": {
+          "title": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484/",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "NEWTON"
+          },
+          {
+            "word": "4D",
+            "guess": "HARMER"
+          },
+          {
+            "word": "7A",
+            "guess": "RAGE"
+          },
+          {
+            "word": "8A",
+            "guess": "MUSE"
+          },
+          {
+            "word": "1D",
+            "guess": "BENAPOLE"
+          },
+          {
+            "word": "3D",
+            "guess": "ROULETTE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "JOGI"
+          },
+          {
+            "word": "7A",
+            "guess": "RAGE"
+          },
+          {
+            "word": "3D",
+            "guess": "ROULETTE"
+          },
+          {
+            "word": "8A",
+            "guess": "MUSE"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BENAPOLE"
+          },
+          {
+            "word": "8A",
+            "guess": "MUSE"
+          },
+          {
+            "word": "7A",
+            "guess": "RAGE"
+          },
+          {
+            "word": "2D",
+            "guess": "TEWARI"
+          },
+          {
+            "word": "5A",
+            "guess": "NEWTON"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "words": [
+    {
+      "id": "1D",
+      "answer": "BENAPOLE",
+      "clue": "The Awami League's chosen crossing point for December 28",
+      "topic": "current_affairs",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "2D",
+      "answer": "TEWARI",
+      "clue": "His ex-officio seat lifts the Corporation's majority mark to 19",
+      "topic": "current_affairs",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "3D",
+      "answer": "ROULETTE",
+      "clue": "Number 17 kept coming good for a dozing star at this table",
+      "topic": "entertainment",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "4D",
+      "answer": "HARMER",
+      "clue": "Ponting cited Green's jitters against him on a turning Cape Town pitch",
+      "topic": "sports",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "5A",
+      "answer": "NEWTON",
+      "clue": "A physicist's surname that sat atop a Heath long before Old Trafford fame",
+      "topic": "sports",
+      "level": "oblique",
+      "in_headline": false
+    },
+    {
+      "id": "6A",
+      "answer": "JOGI",
+      "clue": "Song idea Shashwat Sachdev had toyed with since Veere Di Wedding",
+      "topic": "entertainment",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "7A",
+      "answer": "RAGE",
+      "clue": "What Salman's SVC63 poster says it is time to unchain",
+      "topic": "entertainment",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "8A",
+      "answer": "MUSE",
+      "clue": "Meta's AI assistant newly rolled out to Indians",
+      "topic": "current_affairs",
+      "level": "direct",
+      "in_headline": true
+    }
+  ],
+  "expected": {
+    "sports_fan": 5.75,
+    "entertainment_fan": 5.81,
+    "current_affairs_fan": 5.81
+  },
+  "on_target": {
+    "sports_fan": 0.62,
+    "entertainment_fan": 0.6,
+    "current_affairs_fan": 0.6
+  },
+  "notes": [
+    "rejected Ayub: evidence is not a quote from the article",
+    "rejected Kuldeep: evidence is not a quote from the article",
+    "rejected Bronny: evidence is not a quote from the article",
+    "rejected fadeaway: evidence is not a quote from the article",
+    "rejected Newton: evidence is not a quote from the article",
+    "rejected Harmer: evidence is not a quote from the article",
+    "rejected southpaw: evidence is not a quote from the article",
+    "rejected Gurnoor: evidence is not a quote from the article",
+    "rejected Siraj: evidence is not a quote from the article",
+    "rejected Budapest: evidence is not a quote from the article",
+    "rejected roulette: evidence is not a quote from the article",
+    "rejected Khiladi: evidence is not a quote from the article",
+    "rejected Daraar: evidence is not a quote from the article",
+    "rejected Suhana: evidence is not a quote from the article",
+    "rejected Baazigar: evidence is not a quote from the article",
+    "rejected Bethlehem: evidence is not a quote from the article",
+    "rejected Jogi: evidence is not a quote from the article",
+    "rejected cutout: evidence is not a quote from the article",
+    "rejected Megaverse: evidence is not a quote from the article",
+    "rejected trishuls: evidence is not a quote from the article",
+    "rejected Bhairava: evidence is not a quote from the article",
+    "rejected Ladak: evidence is not a quote from the article",
+    "rejected Hershel: evidence is not a quote from the article",
+    "rejected Volendam: evidence is not a quote from the article",
+    "rejected Muse: evidence is not a quote from the article",
+    "rejected linen: evidence is not a quote from the article",
+    "rejected Benapole: evidence is not a quote from the article",
+    "rejected repoll: evidence is not a quote from the article",
+    "rejected Nasscom: evidence is not a quote from the article",
+    "rejected Hasina: evidence is not a quote from the article",
+    "rejected Vaishnaw: evidence is not a quote from the article",
+    "rejected Patnaik: evidence is not a quote from the article",
+    "dropped insider clue for NEWTON: \"The Heath whose\" is garbled; doesn't say answer is part of United's former club name. Try \"___ Heath\" fill-in."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "counts": {
+    "sports_fan/headline/direct": [
+      4.0,
+      0.0
+    ],
+    "sports_fan/full/direct": [
+      4.0,
+      0.0
+    ],
+    "entertainment_fan/headline/direct": [
+      4.0,
+      0.0
+    ],
+    "entertainment_fan/full/direct": [
+      1.0,
+      0.0
+    ],
+    "entertainment_fan/hidden/direct": [
+      2.0,
+      1.0
+    ],
+    "current_affairs_fan/full/direct": [
+      3.0,
+      0.0
+    ],
+    "current_affairs_fan/headline/direct": [
+      2.0,
+      0.0
+    ],
+    "current_affairs_fan/hidden/direct": [
+      2.0,
+      1.0
+    ]
+  },
+  "lessons": [
+    {
+      "text": "Do not pick answers that a reader can get from general knowledge alone once they see the clue, such as household-name firms, everyday civic terms or common words. Prefer words that depend on a specific detail of the day's story.",
+      "because": "1A, 2D, 3D and 5D were solved by all three readers, including those who saw only headlines; their clues could be answered from common knowledge.",
+      "learned_in_round": 1
+    },
+    {
+      "text": "Give only one identifying handle in a clue. Do not add a second fact, a worked example or a narrowing detail that independently points to the answer.",
+      "because": "3D added an example to the definition, 5D paired a famous shrine with a named observance, and 8A gave both the state and the recent match. All three readers solved all three.",
+      "learned_in_round": 1
+    }
+  ]
+}
