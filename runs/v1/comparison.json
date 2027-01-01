@@ -1,0 +1,214 @@
+{
+  "summary": {
+    "before": {
+      "mean_words_off_target": 4.67,
+      "share_of_plays_on_target": 0.11,
+      "mean_solved": 7.56
+    },
+    "after": {
+      "mean_words_off_target": 1.89,
+      "share_of_plays_on_target": 0.37,
+      "mean_solved": 5.04
+    }
+  },
+  "plays": [
+    {
+      "day": "2026-12-20",
+      "creator": "before",
+      "replay": 0,
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "distance": 2
+    },
+    {
+      "day": "2026-12-20",
+      "creator": "before",
+      "replay": 1,
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "distance": 2
+    },
+    {
+      "day": "2026-12-20",
+      "creator": "before",
+      "replay": 2,
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "distance": 2
+    },
+    {
+      "day": "2026-12-20",
+      "creator": "after",
+      "replay": 0,
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "distance": 2
+    },
+    {
+      "day": "2026-12-20",
+      "creator": "after",
+      "replay": 1,
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "distance": 3
+    },
+    {
+      "day": "2026-12-20",
+      "creator": "after",
+      "replay": 2,
+      "solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "distance": 3
+    },
+    {
+      "day": "2026-12-21",
+      "creator": "before",
+      "replay": 0,
+      "solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      },
+      "distance": 6
+    },
+    {
+      "day": "2026-12-21",
+      "creator": "before",
+      "replay": 1,
+      "solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      },
+      "distance": 6
+    },
+    {
+      "day": "2026-12-21",
+      "creator": "before",
+      "replay": 2,
+      "solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      },
+      "distance": 6
+    },
+    {
+      "day": "2026-12-21",
+      "creator": "after",
+      "replay": 0,
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "distance": 2
+    },
+    {
+      "day": "2026-12-21",
+      "creator": "after",
+      "replay": 1,
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
+      },
+      "distance": 1
+    },
+    {
+      "day": "2026-12-21",
+      "creator": "after",
+      "replay": 2,
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
+      },
+      "distance": 1
+    },
+    {
+      "day": "2026-12-30",
+      "creator": "before",
+      "replay": 0,
+      "solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      },
+      "distance": 6
+    },
+    {
+      "day": "2026-12-30",
+      "creator": "before",
+      "replay": 1,
+      "solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      },
+      "distance": 6
+    },
+    {
+      "day": "2026-12-30",
+      "creator": "before",
+      "replay": 2,
+      "solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      },
+      "distance": 6
+    },
+    {
+      "day": "2026-12-30",
+      "creator": "after",
+      "replay": 0,
+      "solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "distance": 1
+    },
+    {
+      "day": "2026-12-30",
+      "creator": "after",
+      "replay": 1,
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "distance": 2
+    },
+    {
+      "day": "2026-12-30",
+      "creator": "after",
+      "replay": 2,
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "distance": 2
+    }
+  ]
+}
