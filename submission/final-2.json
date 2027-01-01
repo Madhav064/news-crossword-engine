@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##G######",
+    "#PAYTM###",
+    "##B####D#",
+    "##B####A#",
+    "#CARLSEN#",
+    "L####U#G#",
+    "Y#AGARKAR",
+    "O####V#L#",
+    "NASHEED##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GABBA",
+      "clue": "'He is not the Rishabh Pant who walked in' here, says Ashwin",
+      "topic": "sports",
+      "source": {
+        "title": "‘All of us will get out’: Aakash Chopra on Rishabh Pant’s approach",
+        "url": "https://indianexpress.com/article/sports/cricket/r-ashwin-aakash-chopra-disagree-rishabh-pant-test-batting-approach-11028461/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "PAYTM",
+      "clue": "App with 7.9% of UPI transactions in November 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PhonePe, Google Pay get more time as NPCI defers 30% cap on UPI market share to Dec 2027",
+        "url": "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "DANGAL",
+      "clue": "A film whose Rs 2,070 crore total still stood unbeaten at the end of 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dhurandhar 2, Ramayana power India to Rs 17,903 cr worldwide box office haul in 2026",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/dhurandhar-2-ramayana-power-india-to-rs-17903-cr-worldwide-box-office-2026-11028437/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "CARLSEN",
+      "clue": "Magnus, the Norwegian chess star with 10 World Blitz titles",
+      "topic": "sports",
+      "source": {
+        "title": "After controversy in semis, Magnus Carlsen claims 10th World Blitz title",
+        "url": "https://indianexpress.com/article/sports/chess/controversy-magnus-carlsen-10th-world-blitz-championship-11027524/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "SURVE",
+      "clue": "Surname of a violinist whose breath control gave Hindi songs their whistles",
+      "topic": "entertainment",
+      "source": {
+        "title": "Man behind Shah Rukh Khan’s iconic whistles never got the credit; Kishore Kumar called him ‘flawless’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-iconic-whistles-nagesh-surve-never-got-credit-kishore-kumar-called-him-flawless-11028080/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "LYON",
+      "clue": "Nathan, the veteran Australian off-spinner still in the plans for the India tour",
+      "topic": "sports",
+      "source": {
+        "title": "Australia head coach McDonald stresses Nathan Lyon will be on India tour",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "AGARKAR",
+      "clue": "Ajit, the ex-fast bowler who chaired the selectors when Gill became ODI captain",
+      "topic": "sports",
+      "source": {
+        "title": "Agarkar gives a peek into how Gill became India’s ODI captain: ‘Numbers tell you the story’",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "NASHEED",
+      "clue": "He says the Maldives' prosperity is closely linked to India's development",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Stop picking fights with India’: Why Maldives President Muizzu is facing backlash",
+        "url": "https://indianexpress.com/article/world/maldives-president-mohamed-muizzu-india-sovereignty-remarks-mohamed-nasheed-backlash-chennai-airport-11028702/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GABBA"
+        },
+        {
+          "word": "4A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "6D",
+          "guess": "LYON"
+        },
+        {
+          "word": "7A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "2A",
+          "guess": "PAYTM"
+        },
+        {
+          "word": "3D",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "4A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "6D",
+          "guess": "LYON"
+        },
+        {
+          "word": "7A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "5D",
+          "guess": "SURVE"
+        },
+        {
+          "word": "8A",
+          "guess": "MUIZZU"
+        },
+        {
+          "word": "2A",
+          "guess": "PAYTM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "PAYTM"
+        },
+        {
+          "word": "4A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "6D",
+          "guess": "LYON"
+        },
+        {
+          "word": "7A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "3D",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "8A",
+          "guess": "NASHEED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
