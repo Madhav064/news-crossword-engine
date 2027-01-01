@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+# Full article text belongs to the publisher. Only manifests (title, url, hash) are committed.
+data/cache/
+data/daypacks/
+data/llm_cache/
+runs/dev*/
