@@ -1,0 +1,283 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-25",
+    "solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "on_target": 0,
+    "distance": 6,
+    "expected": {
+      "sports_fan": 4.98,
+      "entertainment_fan": 4.98,
+      "current_affairs_fan": 4.98
+    },
+    "change": {
+      "diagnosis": "All eight clues were direct and every reader solved them, so each did its job; the 8 of 8 totals come from the mix of clue kinds, not from wording, so no lesson is needed.",
+      "lessons_added": [],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 0.62,
+        "full/oblique": 0.5,
+        "full/insider": 0.38,
+        "headline/direct": 0.62,
+        "headline/oblique": 0.5,
+        "headline/insider": 0.38,
+        "hidden/direct": 0.62,
+        "hidden/oblique": 0.5,
+        "hidden/insider": 0.38
+      },
+      "estimates_after": {
+        "full/direct": 0.99,
+        "full/oblique": 0.9,
+        "full/insider": 0.85,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.92,
+        "headline/insider": 0.87,
+        "hidden/direct": 0.98,
+        "hidden/oblique": 0.88,
+        "hidden/insider": 0.81
+      }
+    },
+    "rejected": [
+      "dropped direct clue for PUNJAB: Article never mentions five rivers; clue unsupported.",
+      "dropped direct clue for MEHMOOD: Article never mentions Kunwara Baap or calls him a comedy legend.",
+      "dropped direct clue for SATYA: Article only calls Varma 'the Satya director'; nothing on 1998, Mumbai gangsters or Bhiku Mhatre.",
+      "dropped direct clue for MALAIKA: Article never mentions 'Chaiyya Chaiyya'; clue from her marriage to Arbaaz instead.",
+      "dropped direct clue for DUNESDAY: Gives answer away: 'Dune' and 'Doomsday' in the clue spell it out."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "b58d1d5daa20680d"
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-26",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 4
+    },
+    "on_target": 2,
+    "distance": 1,
+    "expected": {
+      "sports_fan": 6.76,
+      "entertainment_fan": 6.74,
+      "current_affairs_fan": 6.69
+    },
+    "change": {
+      "diagnosis": "The only marked fault was one insider clue that both non-readers solved, apparently because it named a well-known relative and so could be answered from general knowledge without the article.",
+      "lessons_added": [
+        {
+          "level": "insider",
+          "text": "Don't build the clue on a family tie or other well-known link to a named person that gives the answer from general knowledge. Leave that name out and rest the clue on a detail found only in the article.",
+          "because": "6A: both headline-only readers (sports_fan and current_affairs_fan) solved it, though the answer was only inside the article and the clue named the answer's sibling.",
+          "learned_in_round": 2
+        }
+      ],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 0.99,
+        "full/oblique": 0.9,
+        "full/insider": 0.85,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.92,
+        "headline/insider": 0.87,
+        "hidden/direct": 0.98,
+        "hidden/oblique": 0.88,
+        "hidden/insider": 0.81
+      },
+      "estimates_after": {
+        "full/direct": 0.99,
+        "full/oblique": 0.94,
+        "full/insider": 0.98,
+        "headline/direct": 0.98,
+        "headline/oblique": 0.83,
+        "headline/insider": 0.75,
+        "hidden/direct": 0.9,
+        "hidden/oblique": 0.53,
+        "hidden/insider": 0.28
+      }
+    },
+    "rejected": [
+      "dropped insider clue for MUSE: APPU, the author's self-named agent linked to Swiggy, also has four letters. Point the clue at Meta's product, e.g. 'Meta assistant rolled out to Indian users'.",
+      "dropped insider clue for ROOT: Article calls Ramesh a former Indian cricketer, never an opener.",
+      "dropped insider clue for CUTOUT: Article also calls it a \"giant poster\", so POSTER (6) fits."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "b58d1d5daa20680d"
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-27",
+    "solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 7
+    },
+    "on_target": 0,
+    "distance": 5,
+    "expected": {
+      "sports_fan": 5.37,
+      "entertainment_fan": 5.51,
+      "current_affairs_fan": 5.74
+    },
+    "change": {
+      "diagnosis": "All the direct clues worked, but every insider clue was solved by at least one headline-only reader, mostly because the clue's own wording led to the answer through general knowledge.",
+      "lessons_added": [
+        {
+          "level": "insider",
+          "text": "Leave out any wording that defines the answer or narrows it by general knowledge, such as its dictionary meaning, the sport or field it belongs to, a near-synonym of its category, or the route or geography around it. Point to it only through an incidental detail from the article, so that someone who hasn't read it is left with several plausible answers of the right length.",
+          "because": "1D: both headline-only readers solved it from the sport and the kind of place. 4D: both headline-only readers solved it from the route and weather. 6A: both headline-only readers solved it from a phrase that all but defines the word. 5D: a headline-only reader solved it from the job and the type of film.",
+          "learned_in_round": 3
+        }
+      ],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 0.99,
+        "full/oblique": 0.94,
+        "full/insider": 0.98,
+        "headline/direct": 0.98,
+        "headline/oblique": 0.83,
+        "headline/insider": 0.75,
+        "hidden/direct": 0.9,
+        "hidden/oblique": 0.53,
+        "hidden/insider": 0.28
+      },
+      "estimates_after": {
+        "full/direct": 0.99,
+        "full/oblique": 0.95,
+        "full/insider": 0.99,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.88,
+        "headline/insider": 0.76,
+        "hidden/direct": 0.93,
+        "hidden/oblique": 0.69,
+        "hidden/insider": 0.64
+      }
+    },
+    "rejected": [
+      "dropped direct clue for KING: SRK did not direct it; Siddharth Anand did, and both co-produced.",
+      "dropped insider clue for TIGERS: Mobbing also happened on the way from the airport, so 'before the highway trouble' is wrong."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "b58d1d5daa20680d"
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-28",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "on_target": 3,
+    "distance": 0,
+    "expected": {
+      "sports_fan": 6.36,
+      "entertainment_fan": 6.48,
+      "current_affairs_fan": 5.88
+    },
+    "change": {
+      "diagnosis": "The only faults were insider clues that headline-only readers could solve (DIWALI, BIRLA and HARARE), while the oblique clues and the other results need no change.",
+      "lessons_added": [
+        {
+          "level": "insider",
+          "text": "Don't use the story's main event, or any link that general knowledge can complete, such as what the holder of an office routinely does, a familiar cause and effect, or a family tie to a named person. Choose a side detail that reveals nothing about the answer's role or why it is in the news, and check that the headline plus the clue still doesn't give the answer.",
+          "because": "8A BIRLA was solved by both headline-only readers because the action described points to the office and so to its holder, and 4D DIWALI was solved by both from a familiar seasonal cause and effect.",
+          "learned_in_round": 4
+        }
+      ],
+      "lessons_dropped": [
+        "Don't build the clue on a family tie or other well-known link to a named person that gives the answer from general knowledge. Leave that name out and rest the clue on a detail found only in the article."
+      ],
+      "estimates_before": {
+        "full/direct": 0.99,
+        "full/oblique": 0.95,
+        "full/insider": 0.99,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.88,
+        "headline/insider": 0.76,
+        "hidden/direct": 0.93,
+        "hidden/oblique": 0.69,
+        "hidden/insider": 0.64
+      },
+      "estimates_after": {
+        "full/direct": 0.99,
+        "full/oblique": 0.98,
+        "full/insider": 0.99,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.89,
+        "headline/insider": 0.85,
+        "hidden/direct": 0.88,
+        "hidden/oblique": 0.19,
+        "hidden/insider": 0.62
+      }
+    },
+    "rejected": [
+      "rejected MOHANLAL: used in an earlier puzzle",
+      "dropped oblique clue for DIWALI: Facts are supported, but the clue never says the answer is a festival.",
+      "dropped insider clue for TATA: AGM was put off because restrictions on SRTT blocked a joint nomination, not a failure to agree. The company is also Tata Sons, not just Tata."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "b58d1d5daa20680d"
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-29",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "on_target": 3,
+    "distance": 0,
+    "expected": {
+      "sports_fan": 6.11,
+      "entertainment_fan": 5.46,
+      "current_affairs_fan": 5.35
+    },
+    "change": {
+      "diagnosis": "The only miss against purpose was one direct clue, whose answer appears only inside the article and whose clue gave headline-only readers too little to recognise it.",
+      "lessons_added": [
+        {
+          "level": "direct",
+          "text": "When the answer isn't in the headline, make the clue solvable from general knowledge alone: lead with the single most famous thing the answer is known for, such as a well-known record, historical event or popular nickname, rather than relying only on its location, category or the article's details.",
+          "because": "5D: both headline-only readers left it blank when the clue gave only a description and a route; only the article reader solved it.",
+          "learned_in_round": 5
+        }
+      ],
+      "lessons_dropped": [],
+      "estimates_before": {
+        "full/direct": 0.99,
+        "full/oblique": 0.98,
+        "full/insider": 0.99,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.89,
+        "headline/insider": 0.85,
+        "hidden/direct": 0.88,
+        "hidden/oblique": 0.19,
+        "hidden/insider": 0.62
+      },
+      "estimates_after": {
+        "full/direct": 1.0,
+        "full/oblique": 0.99,
+        "full/insider": 0.99,
+        "headline/direct": 0.99,
+        "headline/oblique": 0.91,
+        "headline/insider": 0.86,
+        "hidden/direct": 0.57,
+        "hidden/oblique": 0.3,
+        "hidden/insider": 0.61
+      }
+    },
+    "rejected": [
+      "rejected BASTAR: used in an earlier puzzle",
+      "dropped oblique clue for MONROE: Article names only the 19th-century Monroe Doctrine, with no US leader or Marilyn.",
+      "dropped oblique clue for DRASS: Article never says Drass is a town, famed for cold or near Kargil; it calls it a district."
+    ],
+    "player_fingerprint": "484be3fae5ab03aa",
+    "engine_fingerprint": "b58d1d5daa20680d"
+  }
+]

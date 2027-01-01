@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "counts": {
+    "sports_fan/headline/direct": [
+      4.0,
+      0.0
+    ],
+    "sports_fan/full/direct": [
+      2.0,
+      0.0
+    ],
+    "sports_fan/hidden/direct": [
+      2.0,
+      0.0
+    ],
+    "entertainment_fan/full/direct": [
+      3.0,
+      0.0
+    ],
+    "entertainment_fan/hidden/direct": [
+      3.0,
+      0.0
+    ],
+    "entertainment_fan/headline/direct": [
+      2.0,
+      0.0
+    ],
+    "current_affairs_fan/headline/direct": [
+      4.0,
+      0.0
+    ],
+    "current_affairs_fan/hidden/direct": [
+      1.0,
+      0.0
+    ],
+    "current_affairs_fan/full/direct": [
+      3.0,
+      0.0
+    ]
+  },
+  "lessons": [],
+  "used": [
+    "SEMANTICS",
+    "NVIDIA",
+    "GAIKWAD",
+    "JAVELIN",
+    "HALDIA",
+    "SCAM",
+    "FRANKIE",
+    "AYYAPPA"
+  ]
+}

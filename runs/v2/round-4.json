@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "M##BUDDY#",
+    "A######A#",
+    "M##D#C#Z#",
+    "I#WIZARD#",
+    "T##W#K###",
+    "HARARE###",
+    "A##L#####",
+    "##BIRLA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "MAMITHA",
+      "clue": "Actor whose 2026 films are just Rs 55.5 crore short of a Rs 1,000-crore total",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘India’s biggest female superstar’ Mamitha Baiju Rs 55 cr shy of crossing Rs 1,000 cr in 2026",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/mamitha-baiju-irandu-vaanam-box-office-rs-1000-crore-2026-milestone-11024068/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "BUDDY",
+      "clue": "Nickname that Magnus Carlsen christened a young player with",
+      "topic": "sports",
+      "source": {
+        "title": "Miracle of Istanbul: 45th seed Pranav beats Pragg, ends Magnus Carlsen’s reign to become World Rapid Champion",
+        "url": "https://indianexpress.com/article/sports/chess/pranav-praggnanandhaa-magnus-carlsen-world-rapid-champion-11024700/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "YAZD",
+      "clue": "Four-letter city, with Shiraz, where John Abraham has relatives",
+      "topic": "entertainment",
+      "source": {
+        "title": "John Abraham says his mother doesn’t recognise him amid dementia battle: ‘Heartbreaking’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/john-abraham-heartbreaking-iranian-mother-does-not-recognize-him-dementia-11023634/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "DIWALI",
+      "clue": "Festival whose date change is linked to industrial growth slowing to 2.8%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Industry growth slumps to 2.8% in November due to shift in festival calendar",
+        "url": "https://indianexpress.com/article/business/economy/industry-growth-slumps-to-2-8-in-november-due-to-shift-in-festival-calendar-11024440/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "CAKE",
+      "clue": "Item that a host wrote about in capital letters on his blog, puzzled",
+      "topic": "entertainment",
+      "source": {
+        "title": "KBC 18 completes 100 episodes, Amitabh Bachchan puzzled by celebrations: ‘Why the cake?",
+        "url": "https://indianexpress.com/article/entertainment/television/kaun-banega-crorepati-18-completes-100-episodes-amitabh-bachchan-puzzled-by-celebrations-11024438/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "WIZARD",
+      "clue": "A school-stage magician whose songs were really sung by the Tin Man",
+      "topic": "entertainment",
+      "source": {
+        "title": "Palash Sen’s UCLA-educated son is a ‘struggling actor’ in Hollywood; what Shah Rukh Khan told him",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/palash-sens-ucla-educated-son-is-a-struggling-actor-in-hollywood-what-shah-rukh-khan-told-him-11024364/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "HARARE",
+      "clue": "City where a batter walked in at 95/3 and finished 60 not out off 29 balls",
+      "topic": "sports",
+      "source": {
+        "title": "Tilak Varma is ‘a proper, complete package’, says Mohammad Kaif",
+        "url": "https://indianexpress.com/article/sports/cricket/tilak-varma-complete-package-india-middle-order-mohammad-kaif-11024558/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "BIRLA",
+      "clue": "Man who paused proceedings for 20 minutes after papers were thrown",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’",
+        "url": "https://indianexpress.com/article/political-pulse/parliament-opposition-protest-anti-reservation-remarks-bjp-leader-high-court-judge-congress-dmk-sp-11024565/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MAMITHA"
+        },
+        {
+          "word": "2A",
+          "guess": "BUDDY"
+        },
+        {
+          "word": "5D",
+          "guess": "CAKE"
+        },
+        {
+          "word": "4D",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "7A",
+          "guess": "HARARE"
+        },
+        {
+          "word": "8A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "WIZARD"
+        },
+        {
+          "word": "5D",
+          "guess": "CAKE"
+        },
+        {
+          "word": "3D",
+          "guess": "YAZD"
+        },
+        {
+          "word": "1D",
+          "guess": "MAMITHA"
+        },
+        {
+          "word": "4D",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "8A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DIWALI"
+        },
+        {
+          "word": "8A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "1D",
+          "guess": "MAMITHA"
+        },
+        {
+          "word": "5D",
+          "guess": "CAKE"
+        },
+        {
+          "word": "2A",
+          "guess": "PRAGG"
+        },
+        {
+          "word": "7A",
+          "guess": "HARARE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

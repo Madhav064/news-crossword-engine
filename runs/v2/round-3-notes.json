@@ -1,0 +1,330 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-27",
+    "grid": [
+      "#####P###",
+      "#####I#B#",
+      "#PAKISTAN",
+      "###A#T#S#",
+      "#R#TREATY",
+      "#U#R###A#",
+      "#SCABBERS",
+      "#S#######",
+      "MOHANLAL#"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "PISTE",
+        "clue": "Strip where fencer Jyotika Dutta shot her reels once training was over",
+        "topic": "sports",
+        "source": {
+          "title": "I had to become an influencer to afford being a fencer. Now, I’m calling it quits",
+          "url": "https://indianexpress.com/article/sports/jyotika-dutta-retirement-fencing-epee-instagram-influencer-olympics-11022428/",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "BASTAR",
+        "clue": "Tribal region of south Chhattisgarh where the BJP swept civic seats",
+        "topic": "current_affairs",
+        "source": {
+          "title": "After Assembly vandalism shocker, BJP celebrates Bastar sweep in civic elections",
+          "url": "https://indianexpress.com/article/india/after-assembly-vandalism-shocker-bjp-celebrates-bastar-sweep-in-civic-elections-11023168/",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "answer": "PAKISTAN",
+        "clue": "Country whose Super League is luring stars away from the IPL",
+        "topic": "sports",
+        "source": {
+          "title": "‘No idea how Pakistan is funding that’: ECB chief on PSL’s spending spree",
+          "url": "https://indianexpress.com/article/sports/cricket/psl-spending-spree-ecb-chief-richard-gould-ipl-pakistan-india-11022843/",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 4,
+        "answer": "KATRA",
+        "clue": "Town where special trains from Srinagar took travellers stranded by heavy snow",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Railways steps in with 7 specials as J-K snowfall hits air, road traffic",
+          "url": "https://indianexpress.com/article/business/amid-heavy-snowfall-in-kashmir-railways-steps-in-and-runs-7-special-trains-11023012/",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 2,
+        "answer": "RUSSO",
+        "clue": "Surname of the co-director who says people forget these are kids' movies",
+        "topic": "entertainment",
+        "source": {
+          "title": "Avengers Doomsday Box Office Collection Day 10 Updates: Marvel film grosses over Rs 567 crore in India",
+          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-10-live-updates-india-worldwide-11022398/",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 4,
+        "answer": "TREATY",
+        "clue": "Extradition pact Dhaka says must govern how Sheikh Hasina comes home",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘Can’t move freely in India’: Bangladesh says Sheikh Hasina can only be extradited, claims report",
+          "url": "https://indianexpress.com/article/world/sheikh-hasina-return-bangladesh-india-extradition-letter-mea-awami-league-11022913/",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "SCABBERS",
+        "clue": "Ron Weasley's pet rat in Harry Potter",
+        "topic": "entertainment",
+        "source": {
+          "title": "Harry Potter Easter eggs: Scabbers at Godric’s Hollow, tribute to JK Rowling’s first book",
+          "url": "https://indianexpress.com/article/entertainment/web-series/harry-potter-easter-eggs-scabbers-godrics-hollow-jk-rowlings-first-book-11022423/",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "MOHANLAL",
+        "clue": "Actor-host who, like Sudeep, has fronted his Bigg Boss version from its first season",
+        "topic": "entertainment",
+        "source": {
+          "title": "Bigg Boss Kannada Season 13 Winner Updates: Winner Dhanush never expected to reach finale, says mother; he addresses girlfriend’s allegations, Kichcha Sudeep’s gift",
+          "url": "https://indianexpress.com/article/entertainment/regional/bigg-boss-kannada-13-finale-winner-runner-up-live-updates-11022643/",
+          "published_date": "2026-12-27"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "PISTE"
+          },
+          {
+            "word": "2D",
+            "guess": "BASTAR"
+          },
+          {
+            "word": "7A",
+            "guess": "SCABBERS"
+          },
+          {
+            "word": "3A",
+            "guess": "PAKISTAN"
+          },
+          {
+            "word": "4D",
+            "guess": "KATRA"
+          },
+          {
+            "word": "5D",
+            "guess": "RUSSO"
+          },
+          {
+            "word": "6A",
+            "guess": "TREATY"
+          },
+          {
+            "word": "8A",
+            "guess": "MOHANLAL"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "MOHANLAL"
+          },
+          {
+            "word": "3A",
+            "guess": "PAKISTAN"
+          },
+          {
+            "word": "2D",
+            "guess": "BASTAR"
+          },
+          {
+            "word": "1D",
+            "guess": "PISTE"
+          },
+          {
+            "word": "7A",
+            "guess": "SCABBERS"
+          },
+          {
+            "word": "5D",
+            "guess": "RUSSO"
+          },
+          {
+            "word": "4D",
+            "guess": "KATRA"
+          },
+          {
+            "word": "6A",
+            "guess": "TREATY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "SCABBERS"
+          },
+          {
+            "word": "2D",
+            "guess": "BASTAR"
+          },
+          {
+            "word": "3A",
+            "guess": "PAKISTAN"
+          },
+          {
+            "word": "4D",
+            "guess": "KATRA"
+          },
+          {
+            "word": "6A",
+            "guess": "TREATY"
+          },
+          {
+            "word": "1D",
+            "guess": "PISTE"
+          },
+          {
+            "word": "8A",
+            "guess": "MOHANLAL"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "words": [
+    {
+      "id": "1D",
+      "answer": "PISTE",
+      "clue": "Strip where fencer Jyotika Dutta shot her reels once training was over",
+      "topic": "sports",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "2D",
+      "answer": "BASTAR",
+      "clue": "Tribal region of south Chhattisgarh where the BJP swept civic seats",
+      "topic": "current_affairs",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "3A",
+      "answer": "PAKISTAN",
+      "clue": "Country whose Super League is luring stars away from the IPL",
+      "topic": "sports",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "4D",
+      "answer": "KATRA",
+      "clue": "Town where special trains from Srinagar took travellers stranded by heavy snow",
+      "topic": "current_affairs",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "5D",
+      "answer": "RUSSO",
+      "clue": "Surname of the co-director who says people forget these are kids' movies",
+      "topic": "entertainment",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "6A",
+      "answer": "TREATY",
+      "clue": "Extradition pact Dhaka says must govern how Sheikh Hasina comes home",
+      "topic": "current_affairs",
+      "level": "insider",
+      "in_headline": false
+    },
+    {
+      "id": "7A",
+      "answer": "SCABBERS",
+      "clue": "Ron Weasley's pet rat in Harry Potter",
+      "topic": "entertainment",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "8A",
+      "answer": "MOHANLAL",
+      "clue": "Actor-host who, like Sudeep, has fronted his Bigg Boss version from its first season",
+      "topic": "entertainment",
+      "level": "insider",
+      "in_headline": false
+    }
+  ],
+  "expected": {
+    "sports_fan": 5.37,
+    "entertainment_fan": 5.51,
+    "current_affairs_fan": 5.74
+  },
+  "on_target": {
+    "sports_fan": 0.68,
+    "entertainment_fan": 0.88,
+    "current_affairs_fan": 0.81
+  },
+  "notes": [
+    "dropped direct clue for KING: SRK did not direct it; Siddharth Anand did, and both co-produced.",
+    "dropped insider clue for TIGERS: Mobbing also happened on the way from the airport, so 'before the highway trouble' is wrong."
+  ]
+}

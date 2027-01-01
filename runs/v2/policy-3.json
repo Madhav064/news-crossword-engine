@@ -1,0 +1,117 @@
+{
+  "version": 3,
+  "counts": {
+    "sports_fan/headline/direct": [
+      4.5600000000000005,
+      0.0
+    ],
+    "sports_fan/full/direct": [
+      2.2800000000000002,
+      0.0
+    ],
+    "sports_fan/hidden/direct": [
+      1.28,
+      0.0
+    ],
+    "entertainment_fan/full/direct": [
+      2.92,
+      0.0
+    ],
+    "entertainment_fan/hidden/direct": [
+      1.92,
+      0.0
+    ],
+    "entertainment_fan/headline/direct": [
+      3.2800000000000002,
+      0.0
+    ],
+    "current_affairs_fan/headline/direct": [
+      4.5600000000000005,
+      0.0
+    ],
+    "current_affairs_fan/hidden/direct": [
+      0.64,
+      0.0
+    ],
+    "current_affairs_fan/full/direct": [
+      2.92,
+      0.0
+    ],
+    "sports_fan/headline/insider": [
+      1.6,
+      0.8
+    ],
+    "sports_fan/full/insider": [
+      3.4,
+      0.0
+    ],
+    "sports_fan/hidden/insider": [
+      4.8,
+      0.8
+    ],
+    "entertainment_fan/full/insider": [
+      5.2,
+      0.0
+    ],
+    "entertainment_fan/hidden/insider": [
+      3.0,
+      1.6
+    ],
+    "entertainment_fan/headline/insider": [
+      1.6,
+      0.0
+    ],
+    "current_affairs_fan/full/insider": [
+      2.8,
+      0.0
+    ],
+    "current_affairs_fan/headline/insider": [
+      1.6,
+      0.8
+    ],
+    "current_affairs_fan/hidden/insider": [
+      2.8,
+      3.4
+    ]
+  },
+  "lessons": [
+    {
+      "level": "insider",
+      "text": "Leave out any wording that defines the answer or narrows it by general knowledge, such as its dictionary meaning, the sport or field it belongs to, a near-synonym of its category, or the route or geography around it. Point to it only through an incidental detail from the article, so that someone who hasn't read it is left with several plausible answers of the right length.",
+      "because": "1D: both headline-only readers solved it from the sport and the kind of place. 4D: both headline-only readers solved it from the route and weather. 6A: both headline-only readers solved it from a phrase that all but defines the word. 5D: a headline-only reader solved it from the job and the type of film.",
+      "learned_in_round": 3
+    },
+    {
+      "level": "insider",
+      "text": "Don't build the clue on a family tie or other well-known link to a named person that gives the answer from general knowledge. Leave that name out and rest the clue on a detail found only in the article.",
+      "because": "6A: both headline-only readers (sports_fan and current_affairs_fan) solved it, though the answer was only inside the article and the clue named the answer's sibling.",
+      "learned_in_round": 2
+    }
+  ],
+  "used": [
+    "SEMANTICS",
+    "NVIDIA",
+    "GAIKWAD",
+    "JAVELIN",
+    "HALDIA",
+    "SCAM",
+    "FRANKIE",
+    "AYYAPPA",
+    "NCERT",
+    "RANA",
+    "JOGI",
+    "GLAZER",
+    "CASINO",
+    "MALAIKA",
+    "KAVYA",
+    "BRONNY",
+    "PISTE",
+    "BASTAR",
+    "PAKISTAN",
+    "KATRA",
+    "RUSSO",
+    "TREATY",
+    "SCABBERS",
+    "MOHANLAL"
+  ]
+}

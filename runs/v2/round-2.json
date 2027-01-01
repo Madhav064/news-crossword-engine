@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "####NCERT",
+    "JOGI###A#",
+    "##L#C##N#",
+    "#MALAIKA#",
+    "##Z#S#A##",
+    "##E#I#V##",
+    "#BRONNY##",
+    "####O#A##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "NCERT",
+      "clue": "Council that filed over 30 FIRs and sealed printing presses in a war on fake books",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FIRs, seizures, letters to police chiefs: Big NCERT crackdown on textbook piracy",
+        "url": "https://indianexpress.com/article/india/ncert-textbook-piracy-crackdown-11021984/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "RANA",
+      "clue": "Batter CSK got for just ₹50 lakh to break up a right-handed line-up",
+      "topic": "sports",
+      "source": {
+        "title": "‘They have gone back to the older philosophy’: Aakash Chopra on CSK",
+        "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-nitish-rana-csk-ipl-2027-auction-11021711/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JOGI",
+      "clue": "Old song composer Shashwat Sachdev had wanted to use since his Veere Di Wedding days",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Ranveer Singh suggested Hanumankind for Dhurandhar,’ reveals Shashwat Sachdev",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-singh-suggested-hanumankind-for-dhurandhar-reveals-shashwat-sachdev-11021765/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "GLAZER",
+      "clue": "Family targeted by fans planning a sea of green and gold at Old Trafford",
+      "topic": "sports",
+      "source": {
+        "title": "Why Manchester United fans want to turn Old Trafford into sea of green and gold on Sunday",
+        "url": "https://indianexpress.com/article/sports/football/manchester-united-fan-protests-old-trafford-green-and-gold-glazers-premier-league-relegation-11021851/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "CASINO",
+      "clue": "Place where Rishi Kapoor reportedly fell asleep on number 17 and woke up a winner",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rishi Kapoor passed out in casino after placing a bet, won 4 times: ‘Is this mine?’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/rishi-kapoor-passed-out-casino-after-placing-bet-won-4-times-11021852/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MALAIKA",
+      "clue": "Sister who, Amrita says, put on just 9 kg in pregnancy while she gained 30",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amrita Arora on losing 14 kg in a year, recalls husband’s words: ‘This is not the person I know’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/amrita-arora-on-losing-14-kg-in-a-year-recalls-husbands-words-11021688/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "KAVYA",
+      "clue": "Actor who called her singer partner her 'Yellow Paper Daisy'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Kaala Bhairava marries actor Kavya Kalyanram in an intimate ceremony",
+        "url": "https://indianexpress.com/article/entertainment/telugu/singer-kaala-bhairava-marries-actor-kavya-kalyanram-11021729/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "BRONNY",
+      "clue": "Player whose late defence forced his father's fadeaway to fall short",
+      "topic": "sports",
+      "source": {
+        "title": "Who won the NBA’s first father-son duel when LeBron James faced off against Bronny?",
+        "url": "https://indianexpress.com/article/sports/basketball/lebron-bronny-first-father-son-nba-game-76ers-beat-lakers-11021907/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NCERT"
+        },
+        {
+          "word": "4D",
+          "guess": "GLAZER"
+        },
+        {
+          "word": "5D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "6A",
+          "guess": "MALAIKA"
+        },
+        {
+          "word": "8A",
+          "guess": "BRONNY"
+        },
+        {
+          "word": "2D",
+          "guess": "RANA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MALAIKA"
+        },
+        {
+          "word": "5D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "3A",
+          "guess": "JOGI"
+        },
+        {
+          "word": "4D",
+          "guess": "GLAZERS"
+        },
+        {
+          "word": "1A",
+          "guess": "NCERT"
+        },
+        {
+          "word": "8A",
+          "guess": "BRONNY"
+        },
+        {
+          "word": "7D",
+          "guess": "KAVYA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NCERT"
+        },
+        {
+          "word": "5D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "8A",
+          "guess": "BRONNY"
+        },
+        {
+          "word": "4D",
+          "guess": "GLAZERS"
+        },
+        {
+          "word": "6A",
+          "guess": "MALAIKA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

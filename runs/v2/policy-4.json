@@ -1,0 +1,137 @@
+{
+  "version": 4,
+  "counts": {
+    "sports_fan/headline/direct": [
+      3.648,
+      0.0
+    ],
+    "sports_fan/full/direct": [
+      1.824,
+      0.0
+    ],
+    "sports_fan/hidden/direct": [
+      1.024,
+      0.0
+    ],
+    "entertainment_fan/full/direct": [
+      2.336,
+      0.0
+    ],
+    "entertainment_fan/hidden/direct": [
+      1.536,
+      0.0
+    ],
+    "entertainment_fan/headline/direct": [
+      2.624,
+      0.0
+    ],
+    "current_affairs_fan/headline/direct": [
+      3.648,
+      0.0
+    ],
+    "current_affairs_fan/hidden/direct": [
+      0.512,
+      0.0
+    ],
+    "current_affairs_fan/full/direct": [
+      2.336,
+      0.0
+    ],
+    "sports_fan/headline/insider": [
+      3.2800000000000002,
+      0.64
+    ],
+    "sports_fan/full/insider": [
+      4.720000000000001,
+      0.0
+    ],
+    "sports_fan/hidden/insider": [
+      5.84,
+      0.64
+    ],
+    "entertainment_fan/full/insider": [
+      6.16,
+      0.0
+    ],
+    "entertainment_fan/hidden/insider": [
+      4.4,
+      3.2800000000000002
+    ],
+    "entertainment_fan/headline/insider": [
+      1.28,
+      0.0
+    ],
+    "current_affairs_fan/full/insider": [
+      4.24,
+      0.0
+    ],
+    "current_affairs_fan/headline/insider": [
+      3.2800000000000002,
+      0.64
+    ],
+    "current_affairs_fan/hidden/insider": [
+      3.24,
+      3.72
+    ],
+    "sports_fan/hidden/oblique": [
+      0.0,
+      2.0
+    ],
+    "entertainment_fan/full/oblique": [
+      2.0,
+      0.0
+    ],
+    "current_affairs_fan/hidden/oblique": [
+      0.0,
+      2.0
+    ]
+  },
+  "lessons": [
+    {
+      "level": "insider",
+      "text": "Don't use the story's main event, or any link that general knowledge can complete, such as what the holder of an office routinely does, a familiar cause and effect, or a family tie to a named person. Choose a side detail that reveals nothing about the answer's role or why it is in the news, and check that the headline plus the clue still doesn't give the answer.",
+      "because": "8A BIRLA was solved by both headline-only readers because the action described points to the office and so to its holder, and 4D DIWALI was solved by both from a familiar seasonal cause and effect.",
+      "learned_in_round": 4
+    },
+    {
+      "level": "insider",
+      "text": "Leave out any wording that defines the answer or narrows it by general knowledge, such as its dictionary meaning, the sport or field it belongs to, a near-synonym of its category, or the route or geography around it. Point to it only through an incidental detail from the article, so that someone who hasn't read it is left with several plausible answers of the right length.",
+      "because": "1D: both headline-only readers solved it from the sport and the kind of place. 4D: both headline-only readers solved it from the route and weather. 6A: both headline-only readers solved it from a phrase that all but defines the word. 5D: a headline-only reader solved it from the job and the type of film.",
+      "learned_in_round": 3
+    }
+  ],
+  "used": [
+    "SEMANTICS",
+    "NVIDIA",
+    "GAIKWAD",
+    "JAVELIN",
+    "HALDIA",
+    "SCAM",
+    "FRANKIE",
+    "AYYAPPA",
+    "NCERT",
+    "RANA",
+    "JOGI",
+    "GLAZER",
+    "CASINO",
+    "MALAIKA",
+    "KAVYA",
+    "BRONNY",
+    "PISTE",
+    "BASTAR",
+    "PAKISTAN",
+    "KATRA",
+    "RUSSO",
+    "TREATY",
+    "SCABBERS",
+    "MOHANLAL",
+    "MAMITHA",
+    "BUDDY",
+    "YAZD",
+    "DIWALI",
+    "CAKE",
+    "WIZARD",
+    "HARARE",
+    "BIRLA"
+  ]
+}

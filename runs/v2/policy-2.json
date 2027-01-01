@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "counts": {
+    "sports_fan/headline/direct": [
+      3.2,
+      0.0
+    ],
+    "sports_fan/full/direct": [
+      1.6,
+      0.0
+    ],
+    "sports_fan/hidden/direct": [
+      1.6,
+      0.0
+    ],
+    "entertainment_fan/full/direct": [
+      2.4,
+      0.0
+    ],
+    "entertainment_fan/hidden/direct": [
+      2.4,
+      0.0
+    ],
+    "entertainment_fan/headline/direct": [
+      1.6,
+      0.0
+    ],
+    "current_affairs_fan/headline/direct": [
+      3.2,
+      0.0
+    ],
+    "current_affairs_fan/hidden/direct": [
+      0.8,
+      0.0
+    ],
+    "current_affairs_fan/full/direct": [
+      2.4,
+      0.0
+    ],
+    "sports_fan/headline/insider": [
+      2.0,
+      1.0
+    ],
+    "sports_fan/full/insider": [
+      3.0,
+      0.0
+    ],
+    "sports_fan/hidden/insider": [
+      1.0,
+      1.0
+    ],
+    "entertainment_fan/full/insider": [
+      4.0,
+      0.0
+    ],
+    "entertainment_fan/hidden/insider": [
+      0.0,
+      2.0
+    ],
+    "entertainment_fan/headline/insider": [
+      2.0,
+      0.0
+    ],
+    "current_affairs_fan/full/insider": [
+      1.0,
+      0.0
+    ],
+    "current_affairs_fan/headline/insider": [
+      2.0,
+      1.0
+    ],
+    "current_affairs_fan/hidden/insider": [
+      1.0,
+      3.0
+    ]
+  },
+  "lessons": [
+    {
+      "level": "insider",
+      "text": "Don't build the clue on a family tie or other well-known link to a named person that gives the answer from general knowledge. Leave that name out and rest the clue on a detail found only in the article.",
+      "because": "6A: both headline-only readers (sports_fan and current_affairs_fan) solved it, though the answer was only inside the article and the clue named the answer's sibling.",
+      "learned_in_round": 2
+    }
+  ],
+  "used": [
+    "SEMANTICS",
+    "NVIDIA",
+    "GAIKWAD",
+    "JAVELIN",
+    "HALDIA",
+    "SCAM",
+    "FRANKIE",
+    "AYYAPPA",
+    "NCERT",
+    "RANA",
+    "JOGI",
+    "GLAZER",
+    "CASINO",
+    "MALAIKA",
+    "KAVYA",
+    "BRONNY"
+  ]
+}

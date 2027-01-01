@@ -1,0 +1,331 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-29",
+    "grid": [
+      "###PRANAV",
+      "######O##",
+      "###KAVERI",
+      "Y##O##L##",
+      "U##L#D###",
+      "V##K#R###",
+      "RABADA###",
+      "A##T#S###",
+      "J##ARSHAD"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 4,
+        "answer": "PRANAV",
+        "clue": "Venkatesh who became India's new World Rapid chess champion",
+        "topic": "sports",
+        "source": {
+          "title": "Pranav Venkatesh: the making of India’s new World Rapid chess champion",
+          "url": "https://indianexpress.com/article/sports/chess/pranav-venkatesh-the-making-of-indias-new-world-rapid-chess-champion-11026030/",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "NOEL",
+        "clue": "Half-brother of Jimmy Tata, at odds with some fellow trustees",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
+          "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "KAVERI",
+        "clue": "Actor-musician who shares her name with a great river of the south",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘My parents’ separation was a godsend’: Shekhar Kapur, Suchitra Krishnamoorthi’s daughter",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/shekhar-kapur-suchitra-krishnamoorthi-kaveri-parents-divorce-was-godsend-11025297/",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 4,
+        "answer": "KOLKATA",
+        "clue": "City where Viswanathan Anand is due to play rapid and blitz from January 7",
+        "topic": "sports",
+        "source": {
+          "title": "Tata Steel Chess India earns place in FIDE Circuit 2026–27",
+          "url": "https://indianexpress.com/article/sports/chess/tata-steel-chess-india-fide-circuit-2026-27-viswanathan-anand-11026086/",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 1,
+        "answer": "YUVRAJ",
+        "clue": "Singh who mentored Abhishek Sharma",
+        "topic": "sports",
+        "source": {
+          "title": "Made him run 90 runs: Yuvraj opens up on disciplining Abhishek after night outs",
+          "url": "https://indianexpress.com/article/sports/cricket/yuvraj-singh-discipline-abhishek-sharma-punish-90-runs-11025565/",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 6,
+        "answer": "DRASS",
+        "clue": "Snowbound Ladakh town on the Srinagar-Leh highway",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Buried under snow for four days, 2 found alive on Srinagar-Leh highway",
+          "url": "https://indianexpress.com/article/india/ladakh-avalanche-rescue-drass-srinagar-leh-highway-11025973/",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "RABADA",
+        "clue": "He finished with figures identical to Anrich Nortje's as England fell short",
+        "topic": "sports",
+        "source": {
+          "title": "Updated WTC Points Table after South Africa beat England in 2nd Test: What it means for India",
+          "url": "https://indianexpress.com/article/sports/cricket/updated-wtc-points-table-england-south-africa-india-scenario-11025912/",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 4,
+        "answer": "ARSHAD",
+        "clue": "Warsi who plays Sallah in King",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘There cannot be another SRK,’ says Arshad Warsi amid row over King’s Durga Puja scene",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/there-cannot-be-another-shah-rukh-khan-says-king-actor-arshad-warsi-11025816/",
+          "published_date": "2026-12-29"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "YUVRAJ"
+          },
+          {
+            "word": "1A",
+            "guess": "PRANAV"
+          },
+          {
+            "word": "3D",
+            "guess": "KOLKATA"
+          },
+          {
+            "word": "6A",
+            "guess": "RABADA"
+          },
+          {
+            "word": "7A",
+            "guess": "ARSHAD"
+          },
+          {
+            "word": "2D",
+            "guess": "NOEL"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ARSHAD"
+          },
+          {
+            "word": "4D",
+            "guess": "YUVRAJ"
+          },
+          {
+            "word": "1A",
+            "guess": "PRANAV"
+          },
+          {
+            "word": "3A",
+            "guess": "KAVERI"
+          },
+          {
+            "word": "2D",
+            "guess": "NOEL"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "PRANAV"
+          },
+          {
+            "word": "4D",
+            "guess": "YUVRAJ"
+          },
+          {
+            "word": "5D",
+            "guess": "DRASS"
+          },
+          {
+            "word": "2D",
+            "guess": "NOEL"
+          },
+          {
+            "word": "7A",
+            "guess": "ARSHAD"
+          },
+          {
+            "word": "6A",
+            "guess": "RABADA"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "words": [
+    {
+      "id": "1A",
+      "answer": "PRANAV",
+      "clue": "Venkatesh who became India's new World Rapid chess champion",
+      "topic": "sports",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "2D",
+      "answer": "NOEL",
+      "clue": "Half-brother of Jimmy Tata, at odds with some fellow trustees",
+      "topic": "current_affairs",
+      "level": "oblique",
+      "in_headline": false
+    },
+    {
+      "id": "3A",
+      "answer": "KAVERI",
+      "clue": "Actor-musician who shares her name with a great river of the south",
+      "topic": "entertainment",
+      "level": "oblique",
+      "in_headline": false
+    },
+    {
+      "id": "3D",
+      "answer": "KOLKATA",
+      "clue": "City where Viswanathan Anand is due to play rapid and blitz from January 7",
+      "topic": "sports",
+      "level": "oblique",
+      "in_headline": false
+    },
+    {
+      "id": "4D",
+      "answer": "YUVRAJ",
+      "clue": "Singh who mentored Abhishek Sharma",
+      "topic": "sports",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "5D",
+      "answer": "DRASS",
+      "clue": "Snowbound Ladakh town on the Srinagar-Leh highway",
+      "topic": "current_affairs",
+      "level": "direct",
+      "in_headline": false
+    },
+    {
+      "id": "6A",
+      "answer": "RABADA",
+      "clue": "He finished with figures identical to Anrich Nortje's as England fell short",
+      "topic": "sports",
+      "level": "oblique",
+      "in_headline": false
+    },
+    {
+      "id": "7A",
+      "answer": "ARSHAD",
+      "clue": "Warsi who plays Sallah in King",
+      "topic": "entertainment",
+      "level": "direct",
+      "in_headline": true
+    }
+  ],
+  "expected": {
+    "sports_fan": 6.11,
+    "entertainment_fan": 5.46,
+    "current_affairs_fan": 5.35
+  },
+  "on_target": {
+    "sports_fan": 0.79,
+    "entertainment_fan": 0.85,
+    "current_affairs_fan": 0.93
+  },
+  "notes": [
+    "rejected BASTAR: used in an earlier puzzle",
+    "dropped oblique clue for MONROE: Article names only the 19th-century Monroe Doctrine, with no US leader or Marilyn.",
+    "dropped oblique clue for DRASS: Article never says Drass is a town, famed for cold or near Kargil; it calls it a district."
+  ]
+}

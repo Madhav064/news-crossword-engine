@@ -1,0 +1,333 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-25",
+    "grid": [
+      "SEMANTICS",
+      "####V####",
+      "####I#G#J",
+      "#HALDIA#A",
+      "####I#I#V",
+      "S#FRANKIE",
+      "C#####W#L",
+      "AYYAPPA#I",
+      "M#####D#N"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "SEMANTICS",
+        "clue": "The study of meaning in language",
+        "topic": "entertainment",
+        "source": {
+          "title": "Naseeruddin Shah hits back at Karan Johar: ‘Should I react to a wag’s garbled semantics?’",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-hits-back-at-karan-johar-over-dhurandhar-row-11020994/",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "NVIDIA",
+        "clue": "US chip giant led by Jensen Huang",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
+          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 7,
+        "answer": "GAIKWAD",
+        "clue": "Ruturaj ___, elegant right-handed opener",
+        "topic": "sports",
+        "source": {
+          "title": "‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad",
+          "url": "https://indianexpress.com/article/sports/cricket/mohit-sharma-backs-ruturaj-gaikwad-selection-india-vs-zimbabwe-odi-squad-11020492/",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "answer": "JAVELIN",
+        "clue": "Neeraj Chopra's spear",
+        "topic": "sports",
+        "source": {
+          "title": "Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+          "url": "https://indianexpress.com/article/sports/tejaswin-shankar-indian-athletics-roadmap-coaching-2036-olympics-11020613/",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 2,
+        "answer": "HALDIA",
+        "clue": "West Bengal port town downstream of Kolkata",
+        "topic": "current_affairs",
+        "source": {
+          "title": "To boost West Bengal manufacturing, ADB calls for $21-billion policy push",
+          "url": "https://indianexpress.com/article/business/west-bengal-manufacturing-adb-calls-policy-push-11020569/",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 1,
+        "answer": "SCAM",
+        "clue": "A swindle or con",
+        "topic": "current_affairs",
+        "source": {
+          "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+          "url": "https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 3,
+        "answer": "FRANKIE",
+        "clue": "DJ in Kal Ho Naa Ho, also known as Ramdayal",
+        "topic": "entertainment",
+        "source": {
+          "title": "From Kal Ho Naa Ho’s DJ Frankie to Suhana Khan’s King co-star: Shivohaam grabs attention again",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/shivohaam-kal-ho-naa-ho-dj-frankie-suhana-khan-king-co-star-grabs-attention-11020581/",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "AYYAPPA",
+        "clue": "Deity worshipped at Sabarimala",
+        "topic": "entertainment",
+        "source": {
+          "title": "Allu Arjun’s son Allu Ayaan takes Ayyappa Deeksha, Upasana calls it ‘true parenting’",
+          "url": "https://indianexpress.com/article/entertainment/telugu/allu-arjuns-son-allu-ayaan-takes-ayyappa-deeksha-upasana-calls-it-true-parenting-11020810/",
+          "published_date": "2026-12-25"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "AYYAPPA"
+          },
+          {
+            "word": "3D",
+            "guess": "GAIKWAD"
+          },
+          {
+            "word": "7A",
+            "guess": "FRANKIE"
+          },
+          {
+            "word": "2D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1A",
+            "guess": "SEMANTICS"
+          },
+          {
+            "word": "4D",
+            "guess": "JAVELIN"
+          },
+          {
+            "word": "6D",
+            "guess": "SCAM"
+          },
+          {
+            "word": "5A",
+            "guess": "HALDIA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "SEMANTICS"
+          },
+          {
+            "word": "2D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "4D",
+            "guess": "JAVELIN"
+          },
+          {
+            "word": "8A",
+            "guess": "AYYAPPA"
+          },
+          {
+            "word": "7A",
+            "guess": "FRANKIE"
+          },
+          {
+            "word": "3D",
+            "guess": "GAIKWAD"
+          },
+          {
+            "word": "6D",
+            "guess": "SCAM"
+          },
+          {
+            "word": "5A",
+            "guess": "HALDIA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "AYYAPPA"
+          },
+          {
+            "word": "1A",
+            "guess": "SEMANTICS"
+          },
+          {
+            "word": "4D",
+            "guess": "JAVELIN"
+          },
+          {
+            "word": "2D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "3D",
+            "guess": "GAIKWAD"
+          },
+          {
+            "word": "5A",
+            "guess": "HALDIA"
+          },
+          {
+            "word": "7A",
+            "guess": "FRANKIE"
+          },
+          {
+            "word": "6D",
+            "guess": "SCAM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "words": [
+    {
+      "id": "1A",
+      "answer": "SEMANTICS",
+      "clue": "The study of meaning in language",
+      "topic": "entertainment",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "2D",
+      "answer": "NVIDIA",
+      "clue": "US chip giant led by Jensen Huang",
+      "topic": "current_affairs",
+      "level": "direct",
+      "in_headline": false
+    },
+    {
+      "id": "3D",
+      "answer": "GAIKWAD",
+      "clue": "Ruturaj ___, elegant right-handed opener",
+      "topic": "sports",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "4D",
+      "answer": "JAVELIN",
+      "clue": "Neeraj Chopra's spear",
+      "topic": "sports",
+      "level": "direct",
+      "in_headline": false
+    },
+    {
+      "id": "5A",
+      "answer": "HALDIA",
+      "clue": "West Bengal port town downstream of Kolkata",
+      "topic": "current_affairs",
+      "level": "direct",
+      "in_headline": false
+    },
+    {
+      "id": "6D",
+      "answer": "SCAM",
+      "clue": "A swindle or con",
+      "topic": "current_affairs",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "7A",
+      "answer": "FRANKIE",
+      "clue": "DJ in Kal Ho Naa Ho, also known as Ramdayal",
+      "topic": "entertainment",
+      "level": "direct",
+      "in_headline": true
+    },
+    {
+      "id": "8A",
+      "answer": "AYYAPPA",
+      "clue": "Deity worshipped at Sabarimala",
+      "topic": "entertainment",
+      "level": "direct",
+      "in_headline": true
+    }
+  ],
+  "expected": {
+    "sports_fan": 4.98,
+    "entertainment_fan": 4.98,
+    "current_affairs_fan": 4.98
+  },
+  "on_target": {
+    "sports_fan": 0.51,
+    "entertainment_fan": 0.51,
+    "current_affairs_fan": 0.51
+  },
+  "notes": [
+    "dropped direct clue for PUNJAB: Article never mentions five rivers; clue unsupported.",
+    "dropped direct clue for MEHMOOD: Article never mentions Kunwara Baap or calls him a comedy legend.",
+    "dropped direct clue for SATYA: Article only calls Varma 'the Satya director'; nothing on 1998, Mumbai gangsters or Bhiku Mhatre.",
+    "dropped direct clue for MALAIKA: Article never mentions 'Chaiyya Chaiyya'; clue from her marriage to Arbaaz instead.",
+    "dropped direct clue for DUNESDAY: Gives answer away: 'Dune' and 'Doomsday' in the clue spell it out."
+  ]
+}

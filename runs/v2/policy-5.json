@@ -1,0 +1,163 @@
+{
+  "version": 5,
+  "counts": {
+    "sports_fan/headline/direct": [
+      3.9184,
+      0.0
+    ],
+    "sports_fan/full/direct": [
+      3.4592,
+      0.0
+    ],
+    "sports_fan/hidden/direct": [
+      0.8192,
+      1.0
+    ],
+    "entertainment_fan/full/direct": [
+      2.8688000000000002,
+      0.0
+    ],
+    "entertainment_fan/hidden/direct": [
+      1.2288,
+      1.0
+    ],
+    "entertainment_fan/headline/direct": [
+      4.0992,
+      0.0
+    ],
+    "current_affairs_fan/headline/direct": [
+      5.9184,
+      0.0
+    ],
+    "current_affairs_fan/hidden/direct": [
+      0.4096,
+      0.0
+    ],
+    "current_affairs_fan/full/direct": [
+      2.8688000000000002,
+      0.0
+    ],
+    "sports_fan/headline/insider": [
+      2.624,
+      0.512
+    ],
+    "sports_fan/full/insider": [
+      3.776,
+      0.0
+    ],
+    "sports_fan/hidden/insider": [
+      4.672,
+      0.512
+    ],
+    "entertainment_fan/full/insider": [
+      4.928,
+      0.0
+    ],
+    "entertainment_fan/hidden/insider": [
+      3.52,
+      2.624
+    ],
+    "entertainment_fan/headline/insider": [
+      1.024,
+      0.0
+    ],
+    "current_affairs_fan/full/insider": [
+      3.392,
+      0.0
+    ],
+    "current_affairs_fan/headline/insider": [
+      2.624,
+      0.512
+    ],
+    "current_affairs_fan/hidden/insider": [
+      2.592,
+      2.976
+    ],
+    "sports_fan/hidden/oblique": [
+      1.0,
+      2.6
+    ],
+    "entertainment_fan/full/oblique": [
+      2.6,
+      0.0
+    ],
+    "current_affairs_fan/hidden/oblique": [
+      1.0,
+      3.6
+    ],
+    "sports_fan/full/oblique": [
+      2.0,
+      0.0
+    ],
+    "entertainment_fan/hidden/oblique": [
+      1.0,
+      2.0
+    ],
+    "current_affairs_fan/full/oblique": [
+      1.0,
+      0.0
+    ]
+  },
+  "lessons": [
+    {
+      "level": "direct",
+      "text": "When the answer isn't in the headline, make the clue solvable from general knowledge alone: lead with the single most famous thing the answer is known for, such as a well-known record, historical event or popular nickname, rather than relying only on its location, category or the article's details.",
+      "because": "5D: both headline-only readers left it blank when the clue gave only a description and a route; only the article reader solved it.",
+      "learned_in_round": 5
+    },
+    {
+      "level": "insider",
+      "text": "Don't use the story's main event, or any link that general knowledge can complete, such as what the holder of an office routinely does, a familiar cause and effect, or a family tie to a named person. Choose a side detail that reveals nothing about the answer's role or why it is in the news, and check that the headline plus the clue still doesn't give the answer.",
+      "because": "8A BIRLA was solved by both headline-only readers because the action described points to the office and so to its holder, and 4D DIWALI was solved by both from a familiar seasonal cause and effect.",
+      "learned_in_round": 4
+    },
+    {
+      "level": "insider",
+      "text": "Leave out any wording that defines the answer or narrows it by general knowledge, such as its dictionary meaning, the sport or field it belongs to, a near-synonym of its category, or the route or geography around it. Point to it only through an incidental detail from the article, so that someone who hasn't read it is left with several plausible answers of the right length.",
+      "because": "1D: both headline-only readers solved it from the sport and the kind of place. 4D: both headline-only readers solved it from the route and weather. 6A: both headline-only readers solved it from a phrase that all but defines the word. 5D: a headline-only reader solved it from the job and the type of film.",
+      "learned_in_round": 3
+    }
+  ],
+  "used": [
+    "SEMANTICS",
+    "NVIDIA",
+    "GAIKWAD",
+    "JAVELIN",
+    "HALDIA",
+    "SCAM",
+    "FRANKIE",
+    "AYYAPPA",
+    "NCERT",
+    "RANA",
+    "JOGI",
+    "GLAZER",
+    "CASINO",
+    "MALAIKA",
+    "KAVYA",
+    "BRONNY",
+    "PISTE",
+    "BASTAR",
+    "PAKISTAN",
+    "KATRA",
+    "RUSSO",
+    "TREATY",
+    "SCABBERS",
+    "MOHANLAL",
+    "MAMITHA",
+    "BUDDY",
+    "YAZD",
+    "DIWALI",
+    "CAKE",
+    "WIZARD",
+    "HARARE",
+    "BIRLA",
+    "PRANAV",
+    "NOEL",
+    "KAVERI",
+    "KOLKATA",
+    "YUVRAJ",
+    "DRASS",
+    "RABADA",
+    "ARSHAD"
+  ]
+}
