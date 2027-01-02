@@ -21,7 +21,8 @@ grid (unreliable), and test-playing puzzles before a round (the creator may lear
 
 **What the creator learned.** Everyone reads headlines, so answers found in one are almost always solved.
 Words found only inside an article mostly go to the persona who read it. Balancing the two is what
-moves the score. It also learned to leave out giveaways such as the other half of a famous name.
+moves the score. It also wrote itself lessons on wording, such as not
+hinting at a story's main event in the hardest clues.
 
 **Did it improve?** Yes, but unevenly. Words off target per round, summed over the personas: 6, 1, 5, 0, 0.
 Because each round uses different news, I also ran the untrained and trained creators on the same five
