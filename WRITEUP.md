@@ -36,6 +36,7 @@ unseen days, playing each puzzle three times:
 The trained creator did better on all five days, though on 21 December it was still 4.3 words off.
 
 **What went wrong**
+- **I tuned the design on real news.** Trial runs on 22–24 December shaped the code before the five rounds.
 - **This is version 2.** Version 1 (`runs/v1`) also improved, 4.7 to 1.9 over three unseen days, but all its
   lessons pushed towards harder clues and its first final puzzle scored 5, 3 and 3. I made lessons work in
   both directions and repeated all five rounds from zero. I had seen version 1's results on 25–30 December
