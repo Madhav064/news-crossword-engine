@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "########J",
+    "###V#K##A",
+    "##KABADDI",
+    "#B#I#R##S",
+    "POES#A##W",
+    "#N#H#C##A",
+    "EDEN#H##L",
+    "###ADIOS#",
+    "###W#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "JAISWAL",
+      "clue": "Yashasvi ___, who piled up 664 Vijay Hazare Trophy runs for Mumbai",
+      "topic": "sports",
+      "source": {
+        "title": "Why Yashasvi Jaiswal should have been in India squad for Zimbabwe series",
+        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-vijay-hazare-trophy-zimbabwe-odi-squad-omission-11029788/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "VAISHNAW",
+      "clue": "He says a new system will book 1.5 lakh tickets a minute",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways’ 2027 plans: 24 Amrit Bharat trains, overhaul of passenger reservation system",
+        "url": "https://indianexpress.com/article/business/railways-2027-plans-24-amrit-bharat-trains-overhaul-of-passenger-reservation-system-11029782/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "KARACHI",
+      "clue": "City that President Zardari calls Sindh's 'jugular vein'",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Zardari pushes back against Asim Munir’s reported plan to redraw Pakistan’s map",
+        "url": "https://indianexpress.com/article/world/pakistan-president-asif-ali-zardari-warns-against-separating-karachi-from-sindh-asim-munir-provinces-plan-11029604/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "KABADDI",
+      "clue": "Its Pro League is among India's competitions beyond the IPL and WPL",
+      "topic": "sports",
+      "source": {
+        "title": "Sports Ministry invites IPL stakeholders for meeting",
+        "url": "https://indianexpress.com/article/sports/sports-ministry-ipl-stakeholders-meeting-sustainability-mandaviya-11029951/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "BOND",
+      "clue": "James ___, the 007 role going to Robert Pattinson",
+      "topic": "entertainment",
+      "source": {
+        "title": "Denis Villeneuve on directing Robert Pattinson’s James Bond film: ‘Won’t bring me awards or glory’",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/denis-villeneuve-on-directing-james-bond-film-starring-robert-pattinson-11029516/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "POES",
+      "clue": "Name before 'Garden' where a star in a white shirt stepped out to greet hundreds",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year 2027: Varun Dhawan, Neetu Kapoor share glimpses of celebration; Rajinikanth greets fans",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/new-year-2027-varun-dhawan-neetu-kapoor-share-glimpses-of-celebration-rajinikanth-greets-fans-11029330/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "EDEN",
+      "clue": "___ Gardens, where Rohit Sharma made a hundred on his Test debut",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit Sharma returns to Eden Gardens to complete a love story",
+        "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-300th-odi-eden-gardens-india-vs-zimbabwe-2027-world-cup-11029734/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "ADIOS",
+      "clue": "Parting word in the caption of a Salman Khan photo that worried fans",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan’s photo with bruised eye sparks concern among fans",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-photo-with-bruised-eye-sparks-concern-among-fans-11029934/",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "5D",
+          "guess": "BOND"
+        },
+        {
+          "word": "7A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "3D",
+          "guess": "KARACHI"
+        },
+        {
+          "word": "2D",
+          "guess": "VAISHNAW"
+        },
+        {
+          "word": "8A",
+          "guess": "ADIOS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "5D",
+          "guess": "BOND"
+        },
+        {
+          "word": "6A",
+          "guess": "POES"
+        },
+        {
+          "word": "7A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "8A",
+          "guess": "ADIOS"
+        },
+        {
+          "word": "3D",
+          "guess": "KARACHI"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "VAISHNAW"
+        },
+        {
+          "word": "5D",
+          "guess": "BOND"
+        },
+        {
+          "word": "1D",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "7A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "4A",
+          "guess": "KABADDI"
+        },
+        {
+          "word": "3D",
+          "guess": "KARACHI"
+        },
+        {
+          "word": "8A",
+          "guess": "ADIOS"
+        },
+        {
+          "word": "6A",
+          "guess": "ROSS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
