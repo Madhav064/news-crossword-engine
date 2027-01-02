@@ -1,7 +1,5 @@
 # Crossword engine: one-page summary
 
-*Draft. Puzzles 2 and 3 are added once their news days end.*
-
 **How it works.** The creator proposes about 36 words from a day's news, each with a direct, an oblique
 and an insider clue. Code checks every word against its article, a search builds valid grids, and the
 creator picks the grid and clue types it expects will put all three personas on 5 or 6. The player reads
@@ -34,6 +32,17 @@ unseen days, playing each puzzle three times:
 | Persona plays landing on 5 or 6 | 11% | 44% |
 
 The trained creator did better on all five days, though on 21 December it was still 4.3 words off.
+
+**Final puzzles.** Learning is switched off, and the first valid puzzle for each day is kept, whatever it scores.
+
+| News day | Sports fan | Entertainment fan | Current affairs fan |
+|---|---|---|---|
+| 30 December | 8 | 5 | 5 |
+| 31 December | 6 | 6 | 6 |
+| 1 January | 7 | 7 | 7 |
+
+Five of the nine plays landed on 5 or 6. The misses were all too easy. Some easy clues still give away half
+a name, such as "James ___" for BOND.
 
 **What went wrong**
 - **I tuned the design on real news.** Trial runs on 22–24 December shaped the code before the five rounds.
